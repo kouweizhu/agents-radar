@@ -1,0 +1,132 @@
+{
+  "zh": {
+    "ai-cli": [
+      "OpenCode v2.4.3 drops with Automations in Desktop",
+      "Claude Code: auth and MCP issues dominate 50-issue backlog",
+      "OpenAI Codex tackles Windows regressions with 28 PRs",
+      "Gemini CLI pushes agent reliability and sandbox mode",
+      "GitHub Copilot CLI: auth token refresh causing headaches",
+      "Qwen Code joins CLI tool race with active development"
+    ],
+    "ai-agents": [
+      "OpenClaw v2026.12.1-beta.2 released",
+      "v2026.11.12: 122 commits, 38 contributors, 89 PRs merged",
+      "P1 bug: doctor --fix idles 15+ minutes on interactive runs",
+      "Gateway heap memory floor issue on ARM64 under scrutiny",
+      "IronClaw hits 1000+ stars with 100 contributors milestone",
+      "ZeroClaw v0.1.0-alpha launches with 500+ stars"
+    ],
+    "ai-infra": [
+      "vLLM ships ViT Full CUDA Graph support",
+      "vLLM Intel XPU kernel hits v0.1.18 with new optimizations",
+      "SGLang debuts Gluon MegaMoE with EP8 MXFP4 support",
+      "llama.cpp surpasses 1M GitHub stars",
+      "Ollama 0.6.0 expands multimodal and tool-use features",
+      "Unsloth leads fine-tuning efficiency for Llama/Qwen models"
+    ],
+    "ai-trending": [
+      "Claude-BugHunter tops GitHub trending as red-team toolkit",
+      "minimind: train a 64M LLM from scratch in 2 hours",
+      "Firecrawl bridges web crawl data to agent knowledge bases",
+      "LangGraph hits 30k stars for resilient AI agent workflows",
+      "OpenWebUI surpasses 70k stars as top AI web interface",
+      "Google Stitch MCP Skills library opens agent extensibility"
+    ],
+    "ai-web": [
+      "Anthropic refreshes agent tool-design guide (Sep 2025)",
+      "No new OpenAI blog posts recorded today",
+      "Tool use and MCP patterns dominate Anthropic's update",
+      "OpenAI site crawl totals 1151 articles tracked",
+      "Incremental update cycle resumes after weekend lull"
+    ],
+    "ai-hn": [
+      "Claude + researcher discover dwarf planet candidate (202 pts)",
+      "Anthropic cryptanalysis breakthrough rumored on HN",
+      "Claude Code task framing study gets 391 HN comments",
+      "Google ACP \"custom-agent\" burns 4x expected token quota",
+      "AI text generation sped up 7.5x without output changes",
+      "Leaked Gemini API key could trigger full Google account ban"
+    ],
+    "ai-hf": [
+      "Ternary-Bonsai 2.5 27B: 4-bit quantized LLM at top",
+      "LTX-2.5: Lightricks video gen model joins trending",
+      "Inkling-2-Mini: uncensored GGUF variant surfaces",
+      "NVIDIA Nemotron Image 30B A3B text-to-image drops",
+      "SAM3 body segmentation model hits trending",
+      "MoE and 3B-param class dominate language model list"
+    ],
+    "ai-community": [
+      "Devs share hard-won rules for AI agent governance",
+      "Long context windows: still worth it? devs debate",
+      "LLM routing and failover patterns gain traction",
+      "Security alert: open-weight GGUF files can be malicious",
+      "Formal verification meets AI agent safety on Lobste.rs",
+      "MoE models running on 24GB VRAM impresses community"
+    ]
+  },
+  "en": {
+    "ai-cli": [
+      "OpenCode v2.4.3 drops with Automations in Desktop",
+      "Claude Code: auth and MCP issues dominate 50-issue backlog",
+      "OpenAI Codex tackles Windows regressions with 28 PRs",
+      "Gemini CLI pushes agent reliability and sandbox mode",
+      "GitHub Copilot CLI: auth token refresh causing headaches",
+      "Qwen Code joins CLI tool race with active development"
+    ],
+    "ai-agents": [
+      "OpenClaw v2026.12.1-beta.2 released",
+      "v2026.11.12: 122 commits, 38 contributors, 89 PRs merged",
+      "P1 bug: doctor --fix idles 15+ minutes on interactive runs",
+      "Gateway heap memory floor issue on ARM64 under scrutiny",
+      "IronClaw hits 1000+ stars with 100 contributors milestone",
+      "ZeroClaw v0.1.0-alpha launches with 500+ stars"
+    ],
+    "ai-infra": [
+      "vLLM ships ViT Full CUDA Graph support",
+      "vLLM Intel XPU kernel hits v0.1.18 with new optimizations",
+      "SGLang debuts Gluon MegaMoE with EP8 MXFP4 support",
+      "llama.cpp surpasses 1M GitHub stars",
+      "Ollama 0.6.0 expands multimodal and tool-use features",
+      "Unsloth leads fine-tuning efficiency for Llama/Qwen models"
+    ],
+    "ai-trending": [
+      "Claude-BugHunter tops GitHub trending as red-team toolkit",
+      "minimind: train a 64M LLM from scratch in 2 hours",
+      "Firecrawl bridges web crawl data to agent knowledge bases",
+      "LangGraph hits 30k stars for resilient AI agent workflows",
+      "OpenWebUI surpasses 70k stars as top AI web interface",
+      "Google Stitch MCP Skills library opens agent extensibility"
+    ],
+    "ai-web": [
+      "Anthropic refreshes agent tool-design guide (Sep 2025)",
+      "No new OpenAI blog posts recorded today",
+      "Tool use and MCP patterns dominate Anthropic's update",
+      "OpenAI site crawl totals 1151 articles tracked",
+      "Incremental update cycle resumes after weekend lull"
+    ],
+    "ai-hn": [
+      "Claude + researcher discover dwarf planet candidate (202 pts)",
+      "Anthropic cryptanalysis breakthrough rumored on HN",
+      "Claude Code task framing study gets 391 HN comments",
+      "Google ACP \"custom-agent\" burns 4x expected token quota",
+      "AI text generation sped up 7.5x without output changes",
+      "Leaked Gemini API key could trigger full Google account ban"
+    ],
+    "ai-hf": [
+      "Ternary-Bonsai 2.5 27B: 4-bit quantized LLM at top",
+      "LTX-2.5: Lightricks video gen model joins trending",
+      "Inkling-2-Mini: uncensored GGUF variant surfaces",
+      "NVIDIA Nemotron Image 30B A3B text-to-image drops",
+      "SAM3 body segmentation model hits trending",
+      "MoE and 3B-param class dominate language model list"
+    ],
+    "ai-community": [
+      "Devs share hard-won rules for AI agent governance",
+      "Long context windows: still worth it? devs debate",
+      "LLM routing and failover patterns gain traction",
+      "Security alert: open-weight GGUF files can be malicious",
+      "Formal verification meets AI agent safety on Lobste.rs",
+      "MoE models running on 24GB VRAM impresses community"
+    ]
+  }
+}
