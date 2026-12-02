@@ -1,0 +1,134 @@
+{
+  "zh": {
+    "ai-cli": [
+      "Claude Code v2.1.334 发布修复版本",
+      "OpenAI Codex rust-v0.173.0 发布 (42 PRs)",
+      "Copilot CLI 24小时内发布4个补丁",
+      "Gemini CLI v0.73.0-nightly 解决挂起问题",
+      "Codex MCP 泄漏问题领先 (111 👍, 75 评论)",
+      "Qwen Code 加入 CLI 生态阵容"
+    ],
+    "ai-agents": [
+      "OpenClaw v2026.12.1 修复 Gateway 重启问题",
+      "OpenClaw 达到 180 位贡献者, 3,466 次提交",
+      "macOS Gateway 停止失败引发讨论",
+      "深度做梦阶段无法进入下一阶段",
+      "Hermes Agent 获得 267k GitHub stars",
+      "IronClaw、QwenPaw、ZeroClaw 扩展生态"
+    ],
+    "ai-infra": [
+      "vLLM 500 PRs 增加 Intel Arc Pro B70 支持",
+      "SGLang 1.0 发布在即",
+      "llama.cpp 增加 RTX 5090 硬件支持",
+      "Ollama v0.40.19 支持 Mistral Multimodal",
+      "DeepSeek-V4-Pro 挂起困扰 vLLM 用户",
+      "SGLang FP8 KV + FA4 崩溃调查中"
+    ],
+    "ai-trending": [
+      "firecrawl/firecrawl 达到 59k GitHub stars",
+      "hermes-agent 达到 267k stars (顶级 AI 仓库)",
+      "Stitch-Skills 让代理编排工作流",
+      "Cursor 插件生态快速增长",
+      "minimind 从头训练完整 LLM",
+      "autoclip 用 AI 自动剪辑视频"
+    ],
+    "ai-web": [
+      "Claude Opus 5 和 Sonnet 5 在 claude.com 上线",
+      "Claude Haiku 4.5、Opus 4.8 推出",
+      "Anthropic 提交 IPO 路演 (2026年11月)",
+      "Anthropic 承诺投入 1000万美元 于加拿大 AI 研究",
+      "Anthropic 宣布 500万美元 健康补助金",
+      "OpenAI 发布 3 篇文章 (仅元数据)"
+    ],
+    "ai-hn": [
+      "Anthropic 密码分析结果获得 559 赞同",
+      "《苦涩教训》批评获 235 评论",
+      "代码驱动的 AI 插画获得 410 分",
+      "对\"AI\"一词的异议: 542 HN 评论",
+      "GameMaker 采用 Godot AI 政策 (141 分)",
+      "苦涩教训吞噬了你的 AI 工厂: 284 赞同"
+    ],
+    "ai-arxiv": [
+      "多模态代理主动获取证据",
+      "分数居中稳定离线 LLM 强化学习",
+      "苦涩教训触及代理工具 (Freehand)",
+      "OpenEmbed 发布多模态嵌入模型",
+      "进化的评估器改进代理基准",
+      "Anthropic 密码分析发布在 arxiv"
+    ],
+    "ai-community": [
+      "Claude Code 慢了 300 倍—原因在此",
+      "事物分崩离析: 代理工程万岁",
+      "开源 AI 代理安全工具发布",
+      "Gemma 4 在 2018 年笔记本上作为代理运行",
+      "小团队借助 AI 交付四个产品",
+      "Skills 对决 MCP: 哪个范式胜出?"
+    ]
+  },
+  "en": {
+    "ai-cli": [
+      "Claude Code v2.1.334 released with fixes",
+      "OpenAI Codex rust-v0.173.0 drops (42 PRs)",
+      "Copilot CLI ships 4 patches in 24h",
+      "Gemini CLI v0.73.0-nightly tackles hangs",
+      "Codex MCP leak tops issues (111 👍, 75 comments)",
+      "Qwen Code joins CLI ecosystem lineup"
+    ],
+    "ai-agents": [
+      "OpenClaw v2026.12.1 fixes Gateway restarts",
+      "OpenClaw reaches 180 contributors, 3,466 commits",
+      "macOS Gateway stop failures spark debate",
+      "Deep dreaming phase never promotes to next",
+      "Hermes Agent hits 267k GitHub stars",
+      "IronClaw, QwenPaw, ZeroClaw expand ecosystem"
+    ],
+    "ai-infra": [
+      "vLLM 500 PRs add Intel Arc Pro B70 support",
+      "SGLang 1.0 release around the corner",
+      "llama.cpp adds RTX 5090 hardware support",
+      "Ollama v0.40.19 lands Mistral Multimodal",
+      "DeepSeek-V4-Pro hangs plague vLLM users",
+      "SGLang FP8 KV + FA4 crashes under investigation"
+    ],
+    "ai-trending": [
+      "firecrawl/firecrawl hits 59k GitHub stars",
+      "hermes-agent hits 267k stars (top AI repo)",
+      "Stitch-Skills lets agents compose workflows",
+      "Cursor plugins ecosystem growing rapidly",
+      "minimind trains full LLM from scratch",
+      "autoclip uses AI to auto-clip videos"
+    ],
+    "ai-web": [
+      "Claude Opus 5 and Sonnet 5 debut on claude.com",
+      "Claude Haiku 4.5, Opus 4.8 roll out",
+      "Anthropic files IPO roadshow (Nov 2026)",
+      "Anthropic commits $10M to Canadian AI research",
+      "$5M wellbeing grants from Anthropic announced",
+      "OpenAI publishes 3 articles (metadata only)"
+    ],
+    "ai-hn": [
+      "Anthropic cryptanalysis result hits 559 upvotes",
+      "The Bitter Lesson critique gets 235 comments",
+      "Code-driven AI illustrations get 410 points",
+      "Objections to \"AI\" term: 542 HN comments",
+      "GameMaker adopts Godot AI policy (141 points)",
+      "Bitter Lesson ate your AI factory: 284 upvotes"
+    ],
+    "ai-arxiv": [
+      "Multimodal agents acquire evidence proactively",
+      "Score centering stabilizes offline LLM RL",
+      "Bitter Lesson reaches agent harnesses (Freehand)",
+      "OpenEmbed launches multimodal embedding models",
+      "Evolving evaluators improve agent benchmarks",
+      "Anthropic cryptanalysis posted on arxiv"
+    ],
+    "ai-community": [
+      "Claude Code ran 300x slower—here is why",
+      "Things Fall Apart: Long Live Agent Engineering",
+      "Open-source AI agent security tool launches",
+      "Gemma 4 runs as agent on 2018 laptop",
+      "Small team ships four products with AI help",
+      "Skills vs MCP: which paradigm wins?"
+    ]
+  }
+}
