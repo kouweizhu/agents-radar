@@ -1,0 +1,134 @@
+{
+  "zh": {
+    "ai-cli": [
+      "Claude Code v2.1.336 released",
+      "OpenAI Codex ships 10 alpha builds",
+      "Gemini CLI v0.73.0-nightly drops",
+      "Qwen Code joins CLI tools race",
+      "Copilot CLI v1.0.121-0 ships",
+      "OpenCode active with 50 hot issues"
+    ],
+    "ai-agents": [
+      "OpenClaw v2026.12.2 released",
+      "500 issues and 500 PRs active",
+      "Gateway plugin blocks P0 bug",
+      "WAL checkpoint stalls fix P2",
+      "ARM64 startup memory fix in flight",
+      "EAGLE parent resume bug P1"
+    ],
+    "ai-infra": [
+      "llama.cpp b12969 adds Qwen4 support",
+      "vLLM gains NVIDIA Rubin GPU support",
+      "Ollama 0.3.12 ships Qwen4",
+      "SGLang 1.0 roadmap underway",
+      "LiteLLM merges 30+ PRs",
+      "Unsloth trains 8B model in 8h"
+    ],
+    "ai-trending": [
+      "minimind: 64M LLM trained in 2h",
+      "Claude-BugHunter tops GitHub trending",
+      "Superpowers agentic skills debuts",
+      "CLI-Anything bridges agents to CLI",
+      "OpenVINO 2026.5 trending",
+      "Firecrawl scrapes sites for agents"
+    ],
+    "ai-web": [
+      "Anthropic studies Claude election use",
+      "Honeytokens contain AI agents",
+      "Tech giants back post-quantum crypto",
+      "Wellbeing study of 2,000 Claude users",
+      "Anthropic posts 4 new articles",
+      "OpenAI shares 3 official updates"
+    ],
+    "ai-hn": [
+      "MiniMax-M4 open-weight multimodal MoE",
+      "1.7 TB pgvector migrates to Rust",
+      "Agent harnesses need eBPF",
+      "Truss: language for agent-written code",
+      "Code illustrations beat image models",
+      "4M context SubQSavant debuts"
+    ],
+    "ai-arxiv": [
+      "Grounded Policy Learning for agents",
+      "SpatialDarwin tests VLM reasoning",
+      "Trait Selection Decomposition paper",
+      "Counterfeit Agency: AI authorship risks",
+      "EgoCo humanoid collaboration",
+      "AeroPartBench: neural aerodynamics"
+    ],
+    "ai-community": [
+      "MCP is a phone book, not permission",
+      "Cometflow AI IDE launches",
+      "Robot forgets: AI agent memory",
+      "Claude Code supervises Claude Code",
+      "Sans font blocks AI crawlers",
+      "Post-quantum crypto guidance posted"
+    ]
+  },
+  "en": {
+    "ai-cli": [
+      "Claude Code v2.1.336 released",
+      "OpenAI Codex ships 10 alpha builds",
+      "Gemini CLI v0.73.0-nightly drops",
+      "Qwen Code joins CLI tools race",
+      "Copilot CLI v1.0.121-0 ships",
+      "OpenCode active with 50 hot issues"
+    ],
+    "ai-agents": [
+      "OpenClaw v2026.12.2 released",
+      "500 issues and 500 PRs active",
+      "Gateway plugin blocks P0 bug",
+      "WAL checkpoint stalls fix P2",
+      "ARM64 startup memory fix in flight",
+      "EAGLE parent resume bug P1"
+    ],
+    "ai-infra": [
+      "llama.cpp b12969 adds Qwen4 support",
+      "vLLM gains NVIDIA Rubin GPU support",
+      "Ollama 0.3.12 ships Qwen4",
+      "SGLang 1.0 roadmap underway",
+      "LiteLLM merges 30+ PRs",
+      "Unsloth trains 8B model in 8h"
+    ],
+    "ai-trending": [
+      "minimind: 64M LLM trained in 2h",
+      "Claude-BugHunter tops GitHub trending",
+      "Superpowers agentic skills debuts",
+      "CLI-Anything bridges agents to CLI",
+      "OpenVINO 2026.5 trending",
+      "Firecrawl scrapes sites for agents"
+    ],
+    "ai-web": [
+      "Anthropic studies Claude election use",
+      "Honeytokens contain AI agents",
+      "Tech giants back post-quantum crypto",
+      "Wellbeing study of 2,000 Claude users",
+      "Anthropic posts 4 new articles",
+      "OpenAI shares 3 official updates"
+    ],
+    "ai-hn": [
+      "MiniMax-M4 open-weight multimodal MoE",
+      "1.7 TB pgvector migrates to Rust",
+      "Agent harnesses need eBPF",
+      "Truss: language for agent-written code",
+      "Code illustrations beat image models",
+      "4M context SubQSavant debuts"
+    ],
+    "ai-arxiv": [
+      "Grounded Policy Learning for agents",
+      "SpatialDarwin tests VLM reasoning",
+      "Trait Selection Decomposition paper",
+      "Counterfeit Agency: AI authorship risks",
+      "EgoCo humanoid collaboration",
+      "AeroPartBench: neural aerodynamics"
+    ],
+    "ai-community": [
+      "MCP is a phone book, not permission",
+      "Cometflow AI IDE launches",
+      "Robot forgets: AI agent memory",
+      "Claude Code supervises Claude Code",
+      "Sans font blocks AI crawlers",
+      "Post-quantum crypto guidance posted"
+    ]
+  }
+}
