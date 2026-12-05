@@ -1,0 +1,134 @@
+{
+  "zh": {
+    "ai-cli": [
+      "Claude Code v2.1.337: plugin install & mod UI updates",
+      "OpenAI Codex: 13 alpha releases in 48 hours",
+      "Gemini CLI v0.73.0-nightly.20261205 released",
+      "Copilot CLI, OpenCode, Pi, Qwen Code activity",
+      "Claude Code Skills repo added to tracked tools",
+      "7 AI CLI tools tracked; active community across the board"
+    ],
+    "ai-agents": [
+      "OpenClaw v2026.12.3: plugin install safety fixes",
+      "v2026.12.6-beta.1: session sharing + iPhone UI redesign",
+      "SQLite WAL corruption on Linux bug (23 comments)",
+      "Security concern: device takeover vulnerability",
+      "OpenClaw memory ~1.9 GB excess usage issue",
+      "5 OpenClaw ecosystem agents tracked, 500 issues/PRs"
+    ],
+    "ai-infra": [
+      "SGLang v1.0.0 major stable release with breaking changes",
+      "llama.cpp v1.1.1: decision-model batch API rework",
+      "vLLM V1 engine deadlock bug (P0 critical)",
+      "FlashMLA regression on DeepSeek-V4 (P0 critical)",
+      "Qwen3-MoE silently runs with uninitialized experts",
+      "LiteLLM milestone: 2M+ deployments worldwide"
+    ],
+    "ai-trending": [
+      "OpenUI: open-source standard for AI-generated UI",
+      "Decepticon: autonomous hacking agent project",
+      "LlamaFiles: run any LLM from a single file",
+      "AutoGen: Microsoft multi-agent framework (36.6k stars)",
+      "OpenCode: anomaly agent with 50k+ GitHub stars",
+      "CrewAI: multi-agent orchestrators gaining rapid traction"
+    ],
+    "ai-web": [
+      "Anthropic Economics team: AI's economic impact study",
+      "Claude Science: AI workbench for scientists launched",
+      "Jared Kaplan: measuring model capabilities for frontier",
+      "Joint statement: AI industry shifts to post-quantum crypto",
+      "OpenAI: 0 new articles today",
+      "Anthropic shared pretraining loss curve publicly"
+    ],
+    "ai-hn": [
+      "OpenAI Dot discovery ranks #1 on HN (279 points)",
+      "OpenAI Poincaré conjecture paper ranks #2 (94 points)",
+      "MiniMax-M4 open-weight model: 563 points, 203 comments",
+      "Agent harnesses + eBPF ranks #101 (295 points)",
+      "OpenAI math papers and matrix multiplication papers trending",
+      "5+ OpenAI papers dominating HN AI discussions"
+    ],
+    "ai-arxiv": [
+      "Linear Representation Hypothesis for LLMs published",
+      "FireAnt: efficient on-device agentic phone control",
+      "Waiting for Gödel: Self-Improving Agents paper",
+      "HeadStart: speculative decoding optimization",
+      "Low-entanglement tensor-network reservoir computing",
+      "50 AI papers from cs.AI, cs.CL, cs.LG on ArXiv today"
+    ],
+    "ai-community": [
+      "VS Code extension replacing paid AI agents (86 reactions)",
+      "Her AI Studio fundraiser: community AI nonprofit",
+      "Make Claude Code Lean: productivity optimization guide",
+      "Gemma 4 running on constrained hardware",
+      "Open-source RAG from scratch in 2026",
+      "LlamaFiles: run any LLM from a single executable"
+    ]
+  },
+  "en": {
+    "ai-cli": [
+      "Claude Code v2.1.337: plugin install & mod UI updates",
+      "OpenAI Codex: 13 alpha releases in 48 hours",
+      "Gemini CLI v0.73.0-nightly.20261205 released",
+      "Copilot CLI, OpenCode, Pi, Qwen Code activity",
+      "Claude Code Skills repo added to tracked tools",
+      "7 AI CLI tools tracked; active community across the board"
+    ],
+    "ai-agents": [
+      "OpenClaw v2026.12.3: plugin install safety fixes",
+      "v2026.12.6-beta.1: session sharing + iPhone UI redesign",
+      "SQLite WAL corruption on Linux bug (23 comments)",
+      "Security concern: device takeover vulnerability",
+      "OpenClaw memory ~1.9 GB excess usage issue",
+      "5 OpenClaw ecosystem agents tracked, 500 issues/PRs"
+    ],
+    "ai-infra": [
+      "SGLang v1.0.0 major stable release with breaking changes",
+      "llama.cpp v1.1.1: decision-model batch API rework",
+      "vLLM V1 engine deadlock bug (P0 critical)",
+      "FlashMLA regression on DeepSeek-V4 (P0 critical)",
+      "Qwen3-MoE silently runs with uninitialized experts",
+      "LiteLLM milestone: 2M+ deployments worldwide"
+    ],
+    "ai-trending": [
+      "OpenUI: open-source standard for AI-generated UI",
+      "Decepticon: autonomous hacking agent project",
+      "LlamaFiles: run any LLM from a single file",
+      "AutoGen: Microsoft multi-agent framework (36.6k stars)",
+      "OpenCode: anomaly agent with 50k+ GitHub stars",
+      "CrewAI: multi-agent orchestrators gaining rapid traction"
+    ],
+    "ai-web": [
+      "Anthropic Economics team: AI's economic impact study",
+      "Claude Science: AI workbench for scientists launched",
+      "Jared Kaplan: measuring model capabilities for frontier",
+      "Joint statement: AI industry shifts to post-quantum crypto",
+      "OpenAI: 0 new articles today",
+      "Anthropic shared pretraining loss curve publicly"
+    ],
+    "ai-hn": [
+      "OpenAI Dot discovery ranks #1 on HN (279 points)",
+      "OpenAI Poincaré conjecture paper ranks #2 (94 points)",
+      "MiniMax-M4 open-weight model: 563 points, 203 comments",
+      "Agent harnesses + eBPF ranks #101 (295 points)",
+      "OpenAI math papers and matrix multiplication papers trending",
+      "5+ OpenAI papers dominating HN AI discussions"
+    ],
+    "ai-arxiv": [
+      "Linear Representation Hypothesis for LLMs published",
+      "FireAnt: efficient on-device agentic phone control",
+      "Waiting for Gödel: Self-Improving Agents paper",
+      "HeadStart: speculative decoding optimization",
+      "Low-entanglement tensor-network reservoir computing",
+      "50 AI papers from cs.AI, cs.CL, cs.LG on ArXiv today"
+    ],
+    "ai-community": [
+      "VS Code extension replacing paid AI agents (86 reactions)",
+      "Her AI Studio fundraiser: community AI nonprofit",
+      "Make Claude Code Lean: productivity optimization guide",
+      "Gemma 4 running on constrained hardware",
+      "Open-source RAG from scratch in 2026",
+      "LlamaFiles: run any LLM from a single executable"
+    ]
+  }
+}
