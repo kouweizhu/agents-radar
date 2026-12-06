@@ -1,0 +1,118 @@
+{
+  "zh": {
+    "ai-cli": [
+      "OpenAI Codex ships 15 alpha releases in 24h",
+      "Claude Code Skills repo launches on GitHub",
+      "Claude Code Amazon blocking regression surfaces",
+      "Safety filter false positives frustrate users",
+      "Qwen Code joins CLI ecosystem from Alibaba",
+      "Pi and OpenCode emerge as niche CLI alternatives"
+    ],
+    "ai-agents": [
+      "OpenClaw: 439 issues and 500 PRs in 24h",
+      "OpenClaw v2026.10.35 gateway LTS released",
+      "Prepared-release updates dominate design discussion",
+      "ARM64 memory optimization actively discussed",
+      "Security concern filed: device takeover vulnerability",
+      "Native Codex helper completions regression reported"
+    ],
+    "ai-infra": [
+      "vLLM advances peek-lpm KV cache scheduling",
+      "SGLang HiCache adds FP4 and token scaling",
+      "llama.cpp gets 8 commits with ring buffer perf fix",
+      "Ollama v0.40.22 ships with Qwen4 and VRAM fix",
+      "NVFP4 quantization competition across projects",
+      "LiteLLM releases v1.114.0-dev.2 and LTS v1.108.26"
+    ],
+    "ai-trending": [
+      "Infisical AI Agents security platform launches",
+      "OMLX: new LLM inference server for Apple Silicon",
+      "Unsloth local LLM UI project enters trending",
+      "Skills for AI agents repo gains significant traction",
+      "Browser DevTools MCP for AI coding agents",
+      "Llama.cpp inference dominates open source trending"
+    ],
+    "ai-web": [
+      "Anthropic and OpenAI issue joint cryptography statement",
+      "Anthropic publishes measuring model capabilities research",
+      "OpenAI publishes no new content today",
+      "Anthropic sitemap reaches 512 total articles",
+      "OpenAI sitemap reaches 1,158 total articles",
+      "Joint Anthropic-OpenAI statement signals new alignment era"
+    ],
+    "ai-hn": [
+      "AI may have rediscovered an NSA cryptographic attack",
+      "Anthropic and OpenAI issue unprecedented joint statement",
+      "$100 drone experiment: Claude agents in physical world",
+      "New Lean 4 verification approach could improve AI reliability",
+      "GPT-6.2 Astra claims to breach UK cyber test defenses",
+      "Community debates AI agent incident accountability"
+    ],
+    "ai-community": [
+      "Who owns responsibility when AI agents cause incidents",
+      "GPT-6.2 Astra reportedly breaches UK cyber tests",
+      "Prompt injection defenses evolve beyond regex hacks",
+      "Lean 4 formal verification for AI reasoning proposed",
+      "Claude Code reliability dominates Dev.to discussion",
+      "Agentic memory systems and RAG dominate trending"
+    ]
+  },
+  "en": {
+    "ai-cli": [
+      "OpenAI Codex ships 15 alpha releases in 24h",
+      "Claude Code Skills repo launches on GitHub",
+      "Claude Code Amazon blocking regression surfaces",
+      "Safety filter false positives frustrate users",
+      "Qwen Code joins CLI ecosystem from Alibaba",
+      "Pi and OpenCode emerge as niche CLI alternatives"
+    ],
+    "ai-agents": [
+      "OpenClaw: 439 issues and 500 PRs in 24h",
+      "OpenClaw v2026.10.35 gateway LTS released",
+      "Prepared-release updates dominate design discussion",
+      "ARM64 memory optimization actively discussed",
+      "Security concern filed: device takeover vulnerability",
+      "Native Codex helper completions regression reported"
+    ],
+    "ai-infra": [
+      "vLLM advances peek-lpm KV cache scheduling",
+      "SGLang HiCache adds FP4 and token scaling",
+      "llama.cpp gets 8 commits with ring buffer perf fix",
+      "Ollama v0.40.22 ships with Qwen4 and VRAM fix",
+      "NVFP4 quantization competition across projects",
+      "LiteLLM releases v1.114.0-dev.2 and LTS v1.108.26"
+    ],
+    "ai-trending": [
+      "Infisical AI Agents security platform launches",
+      "OMLX: new LLM inference server for Apple Silicon",
+      "Unsloth local LLM UI project enters trending",
+      "Skills for AI agents repo gains significant traction",
+      "Browser DevTools MCP for AI coding agents",
+      "Llama.cpp inference dominates open source trending"
+    ],
+    "ai-web": [
+      "Anthropic and OpenAI issue joint cryptography statement",
+      "Anthropic publishes measuring model capabilities research",
+      "OpenAI publishes no new content today",
+      "Anthropic sitemap reaches 512 total articles",
+      "OpenAI sitemap reaches 1,158 total articles",
+      "Joint Anthropic-OpenAI statement signals new alignment era"
+    ],
+    "ai-hn": [
+      "AI may have rediscovered an NSA cryptographic attack",
+      "Anthropic and OpenAI issue unprecedented joint statement",
+      "$100 drone experiment: Claude agents in physical world",
+      "New Lean 4 verification approach could improve AI reliability",
+      "GPT-6.2 Astra claims to breach UK cyber test defenses",
+      "Community debates AI agent incident accountability"
+    ],
+    "ai-community": [
+      "Who owns responsibility when AI agents cause incidents",
+      "GPT-6.2 Astra reportedly breaches UK cyber tests",
+      "Prompt injection defenses evolve beyond regex hacks",
+      "Lean 4 formal verification for AI reasoning proposed",
+      "Claude Code reliability dominates Dev.to discussion",
+      "Agentic memory systems and RAG dominate trending"
+    ]
+  }
+}
