@@ -1,0 +1,134 @@
+{
+  "zh": {
+    "ai-cli": [
+      "Gemini CLI v0.73.0-nightly adds subagent architecture",
+      "OpenAI Codex ships 6 alpha releases in 24 hours",
+      "Claude Code introduces Passkey auth support",
+      "Copilot CLI brings Fusion multi-model support",
+      "OpenCode patches critical cross-spawn security flaw",
+      "Claude Code Skills ecosystem reaches 8 tools"
+    ],
+    "ai-agents": [
+      "OpenClaw v2026.12.4: safer restart in shared chats",
+      "SQLite WAL corruption blocks 500 OpenClaw agents (P0)",
+      "Model permissions now apply beyond individual chats",
+      "npm update freeze hits Gateway for 19 minutes",
+      "OpenClaw ecosystem: 500 issues and PRs in 24h",
+      "Hermes Agent and QwenPaw drive agent competition"
+    ],
+    "ai-infra": [
+      "SGLang adds Ascend 950 NPU support for Qwen4",
+      "llama.cpp ships 10+ commits with Qwen4 and MoE fixes",
+      "Ollama gains structured output and thinking tokens",
+      "vLLM advances P/D disaggregation for MoE models",
+      "Unsloth hits 22.5k GitHub stars for local LLMs",
+      "DeepSeek-V4.1 optimizations land across all runtimes"
+    ],
+    "ai-trending": [
+      "Strata inference engine tops GitHub with 4.1k stars",
+      "Basalt local inference optimized for NVIDIA Blackwell",
+      "OMLX brings LLM inference to Apple Silicon",
+      "Infisical reaches 32.9k stars for AI agent secrets",
+      "OpenUI aims to standardize generative UI",
+      "Decepticon autonomous hacking agent goes viral"
+    ],
+    "ai-web": [
+      "Anthropic IPO raises $93.5B on Nasdaq (ANT)",
+      "Anthropic closes 1.127B shares at $83 per share",
+      "ANT begins trading on Nasdaq Global Select Market",
+      "Series H raised $65B at $965B valuation in May 2026",
+      "OpenAI publishes no new articles today",
+      "Anthropic sitemap reaches 512 indexed articles"
+    ],
+    "ai-hn": [
+      "NSA weighs restricting AI-powered cryptography work",
+      "Claude agents prepare bug reports using your own tokens",
+      "Show HN: Mistral Vibe for chonky codebases",
+      "Show HN: Opsh terminal AI assistant over SSH",
+      "AI agents fail silently on 38% of data rows in tests",
+      "Show HN: Brood Agent runs on Elixir for code-mode RL"
+    ],
+    "ai-hf": [
+      "Qwen4-35B-A3B leads HF with 5.9k likes",
+      "Unsloth Qwen4 GGUF hits 11.2M downloads",
+      "Baize Unlimited-SVG climbs to 2.5k likes",
+      "AtomicChat uncensored Qwen4 GGUF hits 1.8M DLs",
+      "Thinking Machines Inkling-2-Mini reaches 4k likes",
+      "Google CellGEMMA and MedGEMMA drive medical AI"
+    ],
+    "ai-community": [
+      "AI argues small claims cases: 33 reactions on Dev.to",
+      "Show HN: AI agent drops 38% of rows silently",
+      "MCP servers with per-user permissions gaining traction",
+      "Lobste.rs: Forester achieves 10x speedup on AI tasks",
+      "Prompt injection can exfiltrate data via tool calls",
+      "Raspberry Pi runs 70B model at 2 tok/sec"
+    ]
+  },
+  "en": {
+    "ai-cli": [
+      "Gemini CLI v0.73.0-nightly adds subagent architecture",
+      "OpenAI Codex ships 6 alpha releases in 24 hours",
+      "Claude Code introduces Passkey auth support",
+      "Copilot CLI brings Fusion multi-model support",
+      "OpenCode patches critical cross-spawn security flaw",
+      "Claude Code Skills ecosystem reaches 8 tools"
+    ],
+    "ai-agents": [
+      "OpenClaw v2026.12.4: safer restart in shared chats",
+      "SQLite WAL corruption blocks 500 OpenClaw agents (P0)",
+      "Model permissions now apply beyond individual chats",
+      "npm update freeze hits Gateway for 19 minutes",
+      "OpenClaw ecosystem: 500 issues and PRs in 24h",
+      "Hermes Agent and QwenPaw drive agent competition"
+    ],
+    "ai-infra": [
+      "SGLang adds Ascend 950 NPU support for Qwen4",
+      "llama.cpp ships 10+ commits with Qwen4 and MoE fixes",
+      "Ollama gains structured output and thinking tokens",
+      "vLLM advances P/D disaggregation for MoE models",
+      "Unsloth hits 22.5k GitHub stars for local LLMs",
+      "DeepSeek-V4.1 optimizations land across all runtimes"
+    ],
+    "ai-trending": [
+      "Strata inference engine tops GitHub with 4.1k stars",
+      "Basalt local inference optimized for NVIDIA Blackwell",
+      "OMLX brings LLM inference to Apple Silicon",
+      "Infisical reaches 32.9k stars for AI agent secrets",
+      "OpenUI aims to standardize generative UI",
+      "Decepticon autonomous hacking agent goes viral"
+    ],
+    "ai-web": [
+      "Anthropic IPO raises $93.5B on Nasdaq (ANT)",
+      "Anthropic closes 1.127B shares at $83 per share",
+      "ANT begins trading on Nasdaq Global Select Market",
+      "Series H raised $65B at $965B valuation in May 2026",
+      "OpenAI publishes no new articles today",
+      "Anthropic sitemap reaches 512 indexed articles"
+    ],
+    "ai-hn": [
+      "NSA weighs restricting AI-powered cryptography work",
+      "Claude agents prepare bug reports using your own tokens",
+      "Show HN: Mistral Vibe for chonky codebases",
+      "Show HN: Opsh terminal AI assistant over SSH",
+      "AI agents fail silently on 38% of data rows in tests",
+      "Show HN: Brood Agent runs on Elixir for code-mode RL"
+    ],
+    "ai-hf": [
+      "Qwen4-35B-A3B leads HF with 5.9k likes",
+      "Unsloth Qwen4 GGUF hits 11.2M downloads",
+      "Baize Unlimited-SVG climbs to 2.5k likes",
+      "AtomicChat uncensored Qwen4 GGUF hits 1.8M DLs",
+      "Thinking Machines Inkling-2-Mini reaches 4k likes",
+      "Google CellGEMMA and MedGEMMA drive medical AI"
+    ],
+    "ai-community": [
+      "AI argues small claims cases: 33 reactions on Dev.to",
+      "Show HN: AI agent drops 38% of rows silently",
+      "MCP servers with per-user permissions gaining traction",
+      "Lobste.rs: Forester achieves 10x speedup on AI tasks",
+      "Prompt injection can exfiltrate data via tool calls",
+      "Raspberry Pi runs 70B model at 2 tok/sec"
+    ]
+  }
+}
