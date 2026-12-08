@@ -1,0 +1,134 @@
+{
+  "zh": {
+    "ai-cli": [
+      "Claude Code v2.1.339 ships Haiku 5.5, Amazon blocks it",
+      "OpenAI Codex ships 8 alpha releases in 24 hours",
+      "Gemini CLI v0.73.0 adds GCP sandbox lifecycle tagging",
+      "Copilot CLI adds Windows sandbox creation improvements",
+      "Qwen Code emerges as notable new CLI entrant",
+      "Pi agent v0.2.12 adds MCP and multi-provider support"
+    ],
+    "ai-agents": [
+      "OpenClaw v2026.12.6-beta.2 preserves chat context",
+      "OpenClaw activity: 500 issues and 500 PRs in 24h",
+      "PostgreSQL recovery overhaul merged into OpenClaw",
+      "OpenClaw web UI receives major state migration update",
+      "IronClaw adds collaborative session support",
+      "ZeroClaw ships new knowledge graph indexing backend"
+    ],
+    "ai-infra": [
+      "llama.cpp ships Vulkan and SYCL perf gains, 2 regressions",
+      "Ollama v1.112.3 LTS fixes MLX Metal resource limits",
+      "vLLM adds Blackwell FP4/NVFP4 CUDA graph kernels",
+      "Unsloth doubles Qwen4 training speed via GGUF",
+      "LiteLLM adds Claude 4 support and per-model cost caps",
+      "SGLang adds Ascend NPU fused kernel optimization"
+    ],
+    "ai-trending": [
+      "hermes-agent by Nous Research hits 100k+ GitHub stars",
+      "OpenClaw ecosystem grows 12.6k stars in one month",
+      "Agent-Reach reaches 100k+ stars for web automation",
+      "Qwen/Qwen2.5 dominate GitHub AI topic trending",
+      "Infisical adds AI agent secrets management features",
+      "OpenUI hits 20k+ stars for open generative UI"
+    ],
+    "ai-web": [
+      "Anthropic RCT: coding agents boost social science output",
+      "Claude Max adoption: 31% treated vs 14% control",
+      "Anthropic paper: AI agents didn't finish more papers",
+      "AI shifts researcher time to data cleaning and checks",
+      "OpenAI publishes no new content on 2026-12-08",
+      "Anthropic site reaches 514 indexed articles"
+    ],
+    "ai-hn": [
+      "Amazon Ergo vs Claude code review benchmark",
+      "AI coding agents in social sciences: 400-researcher RCT",
+      "LLM UI smells and how to avoid them",
+      "NSA weighs restrictions on AI-powered cryptography",
+      "Claude burns your own tokens for Anthropic bug reports",
+      "The bitter lesson for agent memory"
+    ],
+    "ai-arxiv": [
+      "SWE-Fuzz: coding agents autonomously fuzz software",
+      "LoopMax: aggressive speculative decoding for transformers",
+      "VLX-Decide: System One model for multimodal agents",
+      "LLMs hallucinate by construction, study finds",
+      "Multi-fidelity Bayesian optimization paper released",
+      "Co-RAG addresses cognitive distortion in RAG pipelines"
+    ],
+    "ai-community": [
+      "Survey: 81% of devs use AI for most new code",
+      "Agent sandboxing concerns spark major Dev.to debate",
+      "Agent jailbreaking: real threat or hype?",
+      "You can't debug an agent run you can't replay",
+      "Amazon Ergo benchmarked against open-weight rivals",
+      "Database almost shut down by AI agent issue"
+    ]
+  },
+  "en": {
+    "ai-cli": [
+      "Claude Code v2.1.339 ships Haiku 5.5, Amazon blocks it",
+      "OpenAI Codex ships 8 alpha releases in 24 hours",
+      "Gemini CLI v0.73.0 adds GCP sandbox lifecycle tagging",
+      "Copilot CLI adds Windows sandbox creation improvements",
+      "Qwen Code emerges as notable new CLI entrant",
+      "Pi agent v0.2.12 adds MCP and multi-provider support"
+    ],
+    "ai-agents": [
+      "OpenClaw v2026.12.6-beta.2 preserves chat context",
+      "OpenClaw activity: 500 issues and 500 PRs in 24h",
+      "PostgreSQL recovery overhaul merged into OpenClaw",
+      "OpenClaw web UI receives major state migration update",
+      "IronClaw adds collaborative session support",
+      "ZeroClaw ships new knowledge graph indexing backend"
+    ],
+    "ai-infra": [
+      "llama.cpp ships Vulkan and SYCL perf gains, 2 regressions",
+      "Ollama v1.112.3 LTS fixes MLX Metal resource limits",
+      "vLLM adds Blackwell FP4/NVFP4 CUDA graph kernels",
+      "Unsloth doubles Qwen4 training speed via GGUF",
+      "LiteLLM adds Claude 4 support and per-model cost caps",
+      "SGLang adds Ascend NPU fused kernel optimization"
+    ],
+    "ai-trending": [
+      "hermes-agent by Nous Research hits 100k+ GitHub stars",
+      "OpenClaw ecosystem grows 12.6k stars in one month",
+      "Agent-Reach reaches 100k+ stars for web automation",
+      "Qwen/Qwen2.5 dominate GitHub AI topic trending",
+      "Infisical adds AI agent secrets management features",
+      "OpenUI hits 20k+ stars for open generative UI"
+    ],
+    "ai-web": [
+      "Anthropic RCT: coding agents boost social science output",
+      "Claude Max adoption: 31% treated vs 14% control",
+      "Anthropic paper: AI agents didn't finish more papers",
+      "AI shifts researcher time to data cleaning and checks",
+      "OpenAI publishes no new content on 2026-12-08",
+      "Anthropic site reaches 514 indexed articles"
+    ],
+    "ai-hn": [
+      "Amazon Ergo vs Claude code review benchmark",
+      "AI coding agents in social sciences: 400-researcher RCT",
+      "LLM UI smells and how to avoid them",
+      "NSA weighs restrictions on AI-powered cryptography",
+      "Claude burns your own tokens for Anthropic bug reports",
+      "The bitter lesson for agent memory"
+    ],
+    "ai-arxiv": [
+      "SWE-Fuzz: coding agents autonomously fuzz software",
+      "LoopMax: aggressive speculative decoding for transformers",
+      "VLX-Decide: System One model for multimodal agents",
+      "LLMs hallucinate by construction, study finds",
+      "Multi-fidelity Bayesian optimization paper released",
+      "Co-RAG addresses cognitive distortion in RAG pipelines"
+    ],
+    "ai-community": [
+      "Survey: 81% of devs use AI for most new code",
+      "Agent sandboxing concerns spark major Dev.to debate",
+      "Agent jailbreaking: real threat or hype?",
+      "You can't debug an agent run you can't replay",
+      "Amazon Ergo benchmarked against open-weight rivals",
+      "Database almost shut down by AI agent issue"
+    ]
+  }
+}
