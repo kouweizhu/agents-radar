@@ -1,0 +1,134 @@
+{
+  "zh": {
+    "ai-cli": [
+      "Claude Code v2.1.340 ships enterprise features",
+      "OpenAI Codex v0.175.0 adds exec --cloud",
+      "Gemini CLI v0.74.0-preview.0 released",
+      "OpenCode v2.5.0 brings MCP connection pooling",
+      "GitHub Copilot CLI hits rapid micro-release cycle",
+      "Qwen Code joins 7-tool CLI ecosystem coverage"
+    ],
+    "ai-agents": [
+      "500 issues + 500 PRs updated in 24h",
+      "OpenClaw v2026.12.6 stable released",
+      "Critical WAL corruption bug being addressed",
+      "Gateway certificate renewal fixes shipped",
+      "3 releases in 2 days (v2026.12.5 to stable)",
+      "Multi-extension bug fixes across 6 modules"
+    ],
+    "ai-infra": [
+      "vLLM v0.7.3 ships prefix caching",
+      "Ollama v0.5.0: quadratic→linear streaming",
+      "Unsloth v0.1.931-beta: Qwen4 MTP update",
+      "New models: Kimi K3.1, DeepSeek V4, Qwen3.8",
+      "Basalt: local inference engine for NVIDIA Blackwell",
+      "LiteLLM v1.113.0 + security patch"
+    ],
+    "ai-trending": [
+      "Basalt: NVIDIA Blackwell local inference engine",
+      "OpenUI: generative UI building tool",
+      "Cognee memory platform hits 18.1k stars",
+      "magnitude inference engine on 11k stars",
+      "chrome-devtools-mcp tops GitHub trending",
+      "Unsloth UI reaches 57.9k GitHub stars"
+    ],
+    "ai-web": [
+      "Claude helps find new dwarf planet candidate",
+      "Anthropic article: AI in scientific discovery",
+      "OpenAI: \"The Deployment Gap\" published",
+      "OpenAI: \"Millennium Expands Openai Access\"",
+      "Anthropic sitemap now 515 articles total",
+      "OpenAI sitemap totals 1,160 articles"
+    ],
+    "ai-hn": [
+      "Nano Banana 3: Google's new model",
+      "Claude cyber safeguards for cryptanalysis",
+      "Open-source models as math research assistants",
+      "State of AI 2026 report discussion",
+      "AMD Ryzen Halo AI: 128GB integrated HBM",
+      "Decepticon: autonomous hacking agent"
+    ],
+    "ai-arxiv": [
+      "Self-evolving AI agents research published",
+      "Open-ended chemical discovery with AI agents",
+      "Measuring AI agent persuasion and negotiation",
+      "Block Boundary Curse in diffusion models",
+      "LLM orchestration of own exploration",
+      "AgentBlackBox: world models for agent debugging"
+    ],
+    "ai-community": [
+      "Debugging AI code: 30 sec write, 3 hrs fix",
+      "What devs never let AI touch in codebases",
+      "Agents passed checks because checks never ran",
+      "Reducing 166 MCP tools to 34 core servers",
+      "AMD MI300X vs NVIDIA H100 benchmarks",
+      "Claude Code benchmarked with and without CLI"
+    ]
+  },
+  "en": {
+    "ai-cli": [
+      "Claude Code v2.1.340 ships enterprise features",
+      "OpenAI Codex v0.175.0 adds exec --cloud",
+      "Gemini CLI v0.74.0-preview.0 released",
+      "OpenCode v2.5.0 brings MCP connection pooling",
+      "GitHub Copilot CLI hits rapid micro-release cycle",
+      "Qwen Code joins 7-tool CLI ecosystem coverage"
+    ],
+    "ai-agents": [
+      "500 issues + 500 PRs updated in 24h",
+      "OpenClaw v2026.12.6 stable released",
+      "Critical WAL corruption bug being addressed",
+      "Gateway certificate renewal fixes shipped",
+      "3 releases in 2 days (v2026.12.5 to stable)",
+      "Multi-extension bug fixes across 6 modules"
+    ],
+    "ai-infra": [
+      "vLLM v0.7.3 ships prefix caching",
+      "Ollama v0.5.0: quadratic→linear streaming",
+      "Unsloth v0.1.931-beta: Qwen4 MTP update",
+      "New models: Kimi K3.1, DeepSeek V4, Qwen3.8",
+      "Basalt: local inference engine for NVIDIA Blackwell",
+      "LiteLLM v1.113.0 + security patch"
+    ],
+    "ai-trending": [
+      "Basalt: NVIDIA Blackwell local inference engine",
+      "OpenUI: generative UI building tool",
+      "Cognee memory platform hits 18.1k stars",
+      "magnitude inference engine on 11k stars",
+      "chrome-devtools-mcp tops GitHub trending",
+      "Unsloth UI reaches 57.9k GitHub stars"
+    ],
+    "ai-web": [
+      "Claude helps find new dwarf planet candidate",
+      "Anthropic article: AI in scientific discovery",
+      "OpenAI: \"The Deployment Gap\" published",
+      "OpenAI: \"Millennium Expands Openai Access\"",
+      "Anthropic sitemap now 515 articles total",
+      "OpenAI sitemap totals 1,160 articles"
+    ],
+    "ai-hn": [
+      "Nano Banana 3: Google's new model",
+      "Claude cyber safeguards for cryptanalysis",
+      "Open-source models as math research assistants",
+      "State of AI 2026 report discussion",
+      "AMD Ryzen Halo AI: 128GB integrated HBM",
+      "Decepticon: autonomous hacking agent"
+    ],
+    "ai-arxiv": [
+      "Self-evolving AI agents research published",
+      "Open-ended chemical discovery with AI agents",
+      "Measuring AI agent persuasion and negotiation",
+      "Block Boundary Curse in diffusion models",
+      "LLM orchestration of own exploration",
+      "AgentBlackBox: world models for agent debugging"
+    ],
+    "ai-community": [
+      "Debugging AI code: 30 sec write, 3 hrs fix",
+      "What devs never let AI touch in codebases",
+      "Agents passed checks because checks never ran",
+      "Reducing 166 MCP tools to 34 core servers",
+      "AMD MI300X vs NVIDIA H100 benchmarks",
+      "Claude Code benchmarked with and without CLI"
+    ]
+  }
+}
