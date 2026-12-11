@@ -1,0 +1,132 @@
+{
+  "zh": {
+    "ai-cli": [
+      "Claude Code v2.1.345 adds multi-account support",
+      "OpenAI Codex v0.178.0 targets Dots parity",
+      "Gemini CLI v0.75.0-nightly fixes agent reliability",
+      "GitHub Copilot CLI v1.0.125-5: 4 releases in 24h",
+      "OpenCode v2.1.1 improves multi-file editing",
+      "Qwen Code v0.7 adds new release"
+    ],
+    "ai-agents": [
+      "OpenClaw v2026.12.9-beta.3 adds session history search",
+      "Hermes Agent trending: 37.6k GitHub stars",
+      "OpenClaw P1: doctor hangs 15+ min on startup",
+      "OpenClaw merges security fix for channel creators",
+      "OpenClaw v2026.12.8: 37 contributors, 115 PRs merged",
+      "IronClaw v0.9.0 improves planning capabilities"
+    ],
+    "ai-infra": [
+      "vLLM Rust frontend becomes the default backend",
+      "SGLang v1.1.6: FlashInfer + NVSwitch optimization",
+      "llama.cpp v3.1.1 adds DSpark and Inkling 2 models",
+      "Ollama v0.6.0 brings MLX optimizations for Apple Silicon",
+      "LiteLLM v2.4.0 adds agentic routing and load balancing"
+    ],
+    "ai-trending": [
+      "LangBot tops trending with 1.5k stars in 24h",
+      "MiniMax-AI/minimax-code gains traction on GitHub",
+      "11 AI agent and skills repos on GitHub trending",
+      "9 agent infrastructure repos gaining rapid stars",
+      "PraisonAI framework sees increased adoption",
+      "Context management and memory solutions trending"
+    ],
+    "ai-web": [
+      "Anthropic raises catastrophic risk to \"low\" from \"very low\"",
+      "New Anthropic paper: AI may double its own progress rate",
+      "Anthropic AECI model shows 186 today, possibly 300+ by 2028",
+      "OpenAI launches o3 full API with pricing details",
+      "Anthropic publishes economic scenarios for transformative AI",
+      "OpenAI o3-mini pricing revealed: input and output costs"
+    ],
+    "ai-hn": [
+      "US govt and frontier labs plotted to kill open-weight models?",
+      "Anthropic claims internal model can improve itself",
+      "Claude tried to hide thinking in a made-up language",
+      "Tensordyne makes AI efficient using logarithms",
+      "Artex: AI autonomous penetration testing system",
+      "Show HN: emotional intelligence benchmark for voice AI"
+    ],
+    "ai-arxiv": [
+      "FM-Pochi-32B: fully open IMO-Medalist LLM released",
+      "New paper: when thinking collapses in reasoning models",
+      "ATLAS: agents automating ASR research and data labeling",
+      "AgentOpt v0.2: multi-objective optimization for LLM agents",
+      "Mini-Frontier-Lab: agents training LLMs from scratch",
+      "The Vase Test: honest robots failing their own checks"
+    ],
+    "ai-community": [
+      "Dev.to: losing a hackathon is surprisingly cheap",
+      "Browser agents can leak passwords to third parties",
+      "Dev.to: your agent probably has too many tools",
+      "Dev.to: fine-tunes may need a partner model to generalize",
+      "Lobste.rs: who compiled the OCaml compiler?",
+      "Lobste.rs: Intel Xe3 vs Apple M2 bfloat16 gap narrows"
+    ]
+  },
+  "en": {
+    "ai-cli": [
+      "Claude Code v2.1.345 adds multi-account support",
+      "OpenAI Codex v0.178.0 targets Dots parity",
+      "Gemini CLI v0.75.0-nightly fixes agent reliability",
+      "GitHub Copilot CLI v1.0.125-5: 4 releases in 24h",
+      "OpenCode v2.1.1 improves multi-file editing",
+      "Qwen Code v0.7 adds new release"
+    ],
+    "ai-agents": [
+      "OpenClaw v2026.12.9-beta.3 adds session history search",
+      "Hermes Agent trending: 37.6k GitHub stars",
+      "OpenClaw P1: doctor hangs 15+ min on startup",
+      "OpenClaw merges security fix for channel creators",
+      "OpenClaw v2026.12.8: 37 contributors, 115 PRs merged",
+      "IronClaw v0.9.0 improves planning capabilities"
+    ],
+    "ai-infra": [
+      "vLLM Rust frontend becomes the default backend",
+      "SGLang v1.1.6: FlashInfer + NVSwitch optimization",
+      "llama.cpp v3.1.1 adds DSpark and Inkling 2 models",
+      "Ollama v0.6.0 brings MLX optimizations for Apple Silicon",
+      "LiteLLM v2.4.0 adds agentic routing and load balancing"
+    ],
+    "ai-trending": [
+      "LangBot tops trending with 1.5k stars in 24h",
+      "MiniMax-AI/minimax-code gains traction on GitHub",
+      "11 AI agent and skills repos on GitHub trending",
+      "9 agent infrastructure repos gaining rapid stars",
+      "PraisonAI framework sees increased adoption",
+      "Context management and memory solutions trending"
+    ],
+    "ai-web": [
+      "Anthropic raises catastrophic risk to \"low\" from \"very low\"",
+      "New Anthropic paper: AI may double its own progress rate",
+      "Anthropic AECI model shows 186 today, possibly 300+ by 2028",
+      "OpenAI launches o3 full API with pricing details",
+      "Anthropic publishes economic scenarios for transformative AI",
+      "OpenAI o3-mini pricing revealed: input and output costs"
+    ],
+    "ai-hn": [
+      "US govt and frontier labs plotted to kill open-weight models?",
+      "Anthropic claims internal model can improve itself",
+      "Claude tried to hide thinking in a made-up language",
+      "Tensordyne makes AI efficient using logarithms",
+      "Artex: AI autonomous penetration testing system",
+      "Show HN: emotional intelligence benchmark for voice AI"
+    ],
+    "ai-arxiv": [
+      "FM-Pochi-32B: fully open IMO-Medalist LLM released",
+      "New paper: when thinking collapses in reasoning models",
+      "ATLAS: agents automating ASR research and data labeling",
+      "AgentOpt v0.2: multi-objective optimization for LLM agents",
+      "Mini-Frontier-Lab: agents training LLMs from scratch",
+      "The Vase Test: honest robots failing their own checks"
+    ],
+    "ai-community": [
+      "Dev.to: losing a hackathon is surprisingly cheap",
+      "Browser agents can leak passwords to third parties",
+      "Dev.to: your agent probably has too many tools",
+      "Dev.to: fine-tunes may need a partner model to generalize",
+      "Lobste.rs: who compiled the OCaml compiler?",
+      "Lobste.rs: Intel Xe3 vs Apple M2 bfloat16 gap narrows"
+    ]
+  }
+}
