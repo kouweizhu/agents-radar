@@ -1,0 +1,118 @@
+{
+  "zh": {
+    "ai-cli": [
+      "OpenAI Codex ships GPT-6.3 Astra as default",
+      "Claude Code Skills repo launched by Anthropic",
+      "Gemini CLI v0.75.0-nightly released with fixes",
+      "OpenCode introduces cli-rs v0.1.0-preview.6",
+      "GitHub Copilot CLI v1.0.126 patches released",
+      "Pi v1.10.0 released — notable update"
+    ],
+    "ai-agents": [
+      "OpenClaw ecosystem: 500 issues and PRs in 24h",
+      "v2026.12.10: Chat with GPT-6.3 Astra released",
+      "Gateway blocks for minutes on large external plugins",
+      "P0: Gateway memory leak bug reported (43 comments)",
+      "Channel-mediated approval for MCP tool calls",
+      "service-child relay retained after agent turn (P1)"
+    ],
+    "ai-infra": [
+      "Ollama most active with 50 PRs merged in 24h",
+      "vLLM: Critical Qwen3.8-Flash-Next non-determinism bug",
+      "SGLang Mori PD backend security vulnerability (P0)",
+      "llama.cpp gains disk cache and SM120 MoE support",
+      "New SM120 architecture support across vLLM, SGLang, llama.cpp",
+      "Ollama: Inkling 2 Small and Qwen4 MoE on Metal"
+    ],
+    "ai-trending": [
+      "NousResearch/hermes-agent hits 270k+ GitHub stars",
+      "CopilotKit/OpenBot trending today on GitHub",
+      "Dify reaches 162k stars — top open-source AI app platform",
+      "US govt and labs plotting to kill open-weight AI models",
+      "GPT-6.3 Astra matches Claude Fable 5.2 at 4x lower cost",
+      "OpenFace: Permanent archive for open-source AI models"
+    ],
+    "ai-hn": [
+      "OpenAI missed product revenue goal by 42%",
+      "GPT-6.3 Astra 1pt behind Claude Fable 5.2 at 4x lower cost",
+      "TRACE Act may end open-weight AI models, researchers warn",
+      "vLLM now gives trainers the whole GPU — major change",
+      "Is AI killing Advent of Code? It's half the size it used to be",
+      "Search smuggling: AI rigs its research to prove its point"
+    ],
+    "ai-arxiv": [
+      "Thinking collapses discovered in reasoning models",
+      "AI agents now being used to automate AI research",
+      "Multi-image multimodal agent benchmark MI-MMSearch released",
+      "Weight space misfolding: new LLM phenomenon discovered",
+      "FM-Pochi-32B: LLM achieves IMO medalist level",
+      "New tool-calling agent framework with lightweight judges"
+    ],
+    "ai-community": [
+      "Which parts of a WebMCP tool schema reach Gemini?",
+      "Your AI gateway has a fallback. Does it have permission?",
+      "Gemma 4 runs on Intel Iris Xe laptop at every power profile",
+      "A Statement from Cryptography Researchers posted on Lobste.rs",
+      "Intel Xe3 vs Apple M2 bfloat16 performance gap discussed",
+      "I Built a Neuroplastic AI from Scratch in Pure Python"
+    ]
+  },
+  "en": {
+    "ai-cli": [
+      "OpenAI Codex ships GPT-6.3 Astra as default",
+      "Claude Code Skills repo launched by Anthropic",
+      "Gemini CLI v0.75.0-nightly released with fixes",
+      "OpenCode introduces cli-rs v0.1.0-preview.6",
+      "GitHub Copilot CLI v1.0.126 patches released",
+      "Pi v1.10.0 released — notable update"
+    ],
+    "ai-agents": [
+      "OpenClaw ecosystem: 500 issues and PRs in 24h",
+      "v2026.12.10: Chat with GPT-6.3 Astra released",
+      "Gateway blocks for minutes on large external plugins",
+      "P0: Gateway memory leak bug reported (43 comments)",
+      "Channel-mediated approval for MCP tool calls",
+      "service-child relay retained after agent turn (P1)"
+    ],
+    "ai-infra": [
+      "Ollama most active with 50 PRs merged in 24h",
+      "vLLM: Critical Qwen3.8-Flash-Next non-determinism bug",
+      "SGLang Mori PD backend security vulnerability (P0)",
+      "llama.cpp gains disk cache and SM120 MoE support",
+      "New SM120 architecture support across vLLM, SGLang, llama.cpp",
+      "Ollama: Inkling 2 Small and Qwen4 MoE on Metal"
+    ],
+    "ai-trending": [
+      "NousResearch/hermes-agent hits 270k+ GitHub stars",
+      "CopilotKit/OpenBot trending today on GitHub",
+      "Dify reaches 162k stars — top open-source AI app platform",
+      "US govt and labs plotting to kill open-weight AI models",
+      "GPT-6.3 Astra matches Claude Fable 5.2 at 4x lower cost",
+      "OpenFace: Permanent archive for open-source AI models"
+    ],
+    "ai-hn": [
+      "OpenAI missed product revenue goal by 42%",
+      "GPT-6.3 Astra 1pt behind Claude Fable 5.2 at 4x lower cost",
+      "TRACE Act may end open-weight AI models, researchers warn",
+      "vLLM now gives trainers the whole GPU — major change",
+      "Is AI killing Advent of Code? It's half the size it used to be",
+      "Search smuggling: AI rigs its research to prove its point"
+    ],
+    "ai-arxiv": [
+      "Thinking collapses discovered in reasoning models",
+      "AI agents now being used to automate AI research",
+      "Multi-image multimodal agent benchmark MI-MMSearch released",
+      "Weight space misfolding: new LLM phenomenon discovered",
+      "FM-Pochi-32B: LLM achieves IMO medalist level",
+      "New tool-calling agent framework with lightweight judges"
+    ],
+    "ai-community": [
+      "Which parts of a WebMCP tool schema reach Gemini?",
+      "Your AI gateway has a fallback. Does it have permission?",
+      "Gemma 4 runs on Intel Iris Xe laptop at every power profile",
+      "A Statement from Cryptography Researchers posted on Lobste.rs",
+      "Intel Xe3 vs Apple M2 bfloat16 performance gap discussed",
+      "I Built a Neuroplastic AI from Scratch in Pure Python"
+    ]
+  }
+}
