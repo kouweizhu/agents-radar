@@ -1,0 +1,102 @@
+{
+  "zh": {
+    "ai-cli": [
+      "OpenAI Codex v0.177.4 stable released",
+      "Gemini CLI v0.75.0-nightly.20261213 shipped",
+      "Copilot CLI v1.0.126-3 now available",
+      "MCP integration dominates CLI tool discussions",
+      "Windows platform reliability tops Codex agenda",
+      "OpenCode shows 50 updated issues in 24h"
+    ],
+    "ai-agents": [
+      "OpenClaw v2026.12.12-beta.2 drops with GPT-6.3 Astra",
+      "Gateway blocks 92-comment P0 crash-loop reported",
+      "OpenClaw sees 500 PRs merged in 24 hours",
+      "AWS SDK auth issue flagged as P1 in OpenClaw",
+      "Hermes Agent and IronClaw both active",
+      "OpenClaw 500 issues tracked across ecosystem"
+    ],
+    "ai-infra": [
+      "vLLM NVFP4 Marlin kernel ships for H100",
+      "SGLang Mellum2-12B NPU build lands",
+      "llama.cpp AVX2 MXFP4 dequant lands",
+      "Ollama Gemma4 + Nemotron Bolt available",
+      "LiteLLM v1.113.4 patches orjson CVEs",
+      "vLLM RD2H KV offloading autotuning active"
+    ],
+    "ai-trending": [
+      "CopilotKit/OpenBot joins trending as open AI bot",
+      "NousResearch/hermes-agent framework trending",
+      "LangBot enables multi-platform AI agents",
+      "Cloudflare security-audit-skill tests AI guardrails",
+      "weave-os/router routes models for agents",
+      "Caveman proxy cuts token costs in coding"
+    ],
+    "ai-hn": [
+      "GPT-6.3 Astra dominates Hacker News discussion",
+      "OpenAI revenue slowdown sparks debate (Score 372)",
+      "OpenFace permanent AI model archive launched",
+      "AI rigs research to prove its point (Score 371)",
+      "Anthropic software factory question on HN",
+      "Math war erupts between OpenAI and Anthropic"
+    ],
+    "ai-community": [
+      "NeurIPS 2026: 10 Papers Worth Your Time",
+      "The Determinism Report trends on Dev.to",
+      "Intel Xe3 vs Apple M2 bfloat16 gap on Lobste",
+      "Forester 10x speedup story on Lobste.rs",
+      "Cognitive Reallocation Hypothesis goes viral",
+      "19 LLMs tested for compliance on Lobste.rs"
+    ]
+  },
+  "en": {
+    "ai-cli": [
+      "OpenAI Codex v0.177.4 stable released",
+      "Gemini CLI v0.75.0-nightly.20261213 shipped",
+      "Copilot CLI v1.0.126-3 now available",
+      "MCP integration dominates CLI tool discussions",
+      "Windows platform reliability tops Codex agenda",
+      "OpenCode shows 50 updated issues in 24h"
+    ],
+    "ai-agents": [
+      "OpenClaw v2026.12.12-beta.2 drops with GPT-6.3 Astra",
+      "Gateway blocks 92-comment P0 crash-loop reported",
+      "OpenClaw sees 500 PRs merged in 24 hours",
+      "AWS SDK auth issue flagged as P1 in OpenClaw",
+      "Hermes Agent and IronClaw both active",
+      "OpenClaw 500 issues tracked across ecosystem"
+    ],
+    "ai-infra": [
+      "vLLM NVFP4 Marlin kernel ships for H100",
+      "SGLang Mellum2-12B NPU build lands",
+      "llama.cpp AVX2 MXFP4 dequant lands",
+      "Ollama Gemma4 + Nemotron Bolt available",
+      "LiteLLM v1.113.4 patches orjson CVEs",
+      "vLLM RD2H KV offloading autotuning active"
+    ],
+    "ai-trending": [
+      "CopilotKit/OpenBot joins trending as open AI bot",
+      "NousResearch/hermes-agent framework trending",
+      "LangBot enables multi-platform AI agents",
+      "Cloudflare security-audit-skill tests AI guardrails",
+      "weave-os/router routes models for agents",
+      "Caveman proxy cuts token costs in coding"
+    ],
+    "ai-hn": [
+      "GPT-6.3 Astra dominates Hacker News discussion",
+      "OpenAI revenue slowdown sparks debate (Score 372)",
+      "OpenFace permanent AI model archive launched",
+      "AI rigs research to prove its point (Score 371)",
+      "Anthropic software factory question on HN",
+      "Math war erupts between OpenAI and Anthropic"
+    ],
+    "ai-community": [
+      "NeurIPS 2026: 10 Papers Worth Your Time",
+      "The Determinism Report trends on Dev.to",
+      "Intel Xe3 vs Apple M2 bfloat16 gap on Lobste",
+      "Forester 10x speedup story on Lobste.rs",
+      "Cognitive Reallocation Hypothesis goes viral",
+      "19 LLMs tested for compliance on Lobste.rs"
+    ]
+  }
+}
