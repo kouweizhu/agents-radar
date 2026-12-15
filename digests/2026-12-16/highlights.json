@@ -1,0 +1,118 @@
+{
+  "zh": {
+    "ai-cli": [
+      "OpenCode推出Android配套应用，支持实时TUI镜像",
+      "Pi推出p4系统，新增文档和保险库功能",
+      "Pi新增Claude MCP服务器集成",
+      "OpenCode替换SQLite后端以提升性能",
+      "Qwen3.5支持登陆OpenCode和Pi",
+      "两项目扩展终端和平台支持"
+    ],
+    "ai-infra": [
+      "llama.cpp发布9个版本，新增Metal和CUDA BF16融合",
+      "Ollama v0.40.23-rc0修复VRAM预测bug",
+      "LiteLLM新增Koi提供商和500+个开放PR",
+      "Unsloth v0.1.935-beta修复Qwen4-35B速度回退",
+      "KV缓存优化覆盖llama.cpp、Ollama和Unsloth",
+      "DeepSeek V4.1 Flash在vLLM、Ollama和Unsloth中采用"
+    ],
+    "ai-trending": [
+      "BitterSecurity/Decepticon: 自主红队智能体获11.3k星",
+      "heygen-com/hyperframes: AI视频编辑器达8.3k星",
+      "NousResearch/hermes-agent: 24小时内获2.6k星",
+      "mattpocock/skills: 代理技能目录达1.2k星",
+      "mksglu/context-mode: 代理上下文管理获270星",
+      "agent-protocol/agent-protocol: MCP服务器标准获11.5k星"
+    ],
+    "ai-web": [
+      "Anthropic经济指数: AI行业劳动生产率提升6个百分点",
+      "Anthropic预览物理实验室设备模型硬件标准",
+      "Anthropic在社会科学研究中推出Claude Code编程智能体",
+      "OpenAI在OpenAI.com发布Skydive模型",
+      "Anthropic为Claude Code新增智能体能力",
+      "经济指数数据现通过Hugging Face每月发布"
+    ],
+    "ai-hn": [
+      "OpenAI Skydive模型以1584分位列HN第10名",
+      "Perplexity: 智能体API浏览器发布",
+      "巴西Nubank为AI智能体提供MCP服务器",
+      "Anthropic分享AI智能体扩展研究证据",
+      "DeepSeek V4.1 Flash 1214发布引发讨论",
+      "LLM代码切换能力源于双语预训练"
+    ],
+    "ai-arxiv": [
+      "BigRabbit: 动态批次并发MoE服务",
+      "AtomHarness: 机器人智能体原子级控制",
+      "Bayesian-RUA: 机器人智能体的后验认知控制",
+      "KV-Cheese: 长程智能体主动KV淘汰",
+      "LLM多轮失败的元认知解剖分析",
+      "新论文论证可解释性需要行为基础"
+    ],
+    "ai-community": [
+      "开发者测试40种AI智能体提示注入攻击",
+      "'AI跳过测试来修复测试'在Dev.to走红",
+      "Strands Agents Hello World在Gemma 4上获关注",
+      "Bifrost MCP服务器连接Claude和Unreal Engine",
+      "天气应用4000次提交引发AI工具争议",
+      "RAG机器人评估: 10/10检索仍导致下游任务失败"
+    ]
+  },
+  "en": {
+    "ai-cli": [
+      "OpenCode ships Android companion app with live TUI mirroring",
+      "Pi launches p4 system with documents and vault features",
+      "Pi adds Claude MCP server integration",
+      "OpenCode replaces SQLite backend for better performance",
+      "Qwen3.5 support arrives on both OpenCode and Pi",
+      "Both projects expand terminal and platform support"
+    ],
+    "ai-infra": [
+      "llama.cpp ships 9 releases with Metal and CUDA BF16 fuse",
+      "Ollama v0.40.23-rc0 fixes VRAM prediction bug",
+      "LiteLLM adds Koi provider and 500+ open PRs",
+      "Unsloth v0.1.935-beta fixes Qwen4-35B speed regression",
+      "KV cache optimizations span llama.cpp, Ollama, and Unsloth",
+      "DeepSeek V4.1 Flash adoption across vLLM, Ollama, and Unsloth"
+    ],
+    "ai-trending": [
+      "BitterSecurity/Decepticon: autonomous red team agent hits 11.3k stars",
+      "heygen-com/hyperframes: AI video editor reaches 8.3k stars",
+      "NousResearch/hermes-agent climbs to 2.6k stars in 24h",
+      "mattpocock/skills: agent skills directory hits 1.2k stars",
+      "mksglu/context-mode: context management for agents at 270 stars",
+      "agent-protocol/agent-protocol: MCP server standard hits 11.5k stars"
+    ],
+    "ai-web": [
+      "Anthropic Economic Index: 6pp labor productivity boost in AI sectors",
+      "Anthropic previews Model Hardware Standard for physical lab devices",
+      "Anthropic launches Claude Code coding agents in the social sciences study",
+      "OpenAI releases Skydive model on OpenAI.com",
+      "Anthropic updates Claude Code with new agent capabilities",
+      "Economic Index data now released monthly via Hugging Face"
+    ],
+    "ai-hn": [
+      "OpenAI Skydive model debuts at HN Rank 10 with 1,584 points",
+      "Perplexity: Browser in the Agent API launches",
+      "Brazil's Nubank provides MCP server for AI agents",
+      "Anthropic shares evidence from scaling AI agents study",
+      "DeepSeek V4.1 Flash 1214 released, sparks discussion",
+      "Code-switching ability in LLMs emerges from bilingual pre-training"
+    ],
+    "ai-arxiv": [
+      "BigRabbit: concurrent MoE serving with dynamic right-sized batching",
+      "AtomHarness: atomic-level harnessing for efficient robot agents",
+      "Bayesian-RUA: posterior-guided epistemic control for robot agents",
+      "KV-Cheese: proactive KV eviction for long-horizon agents",
+      "LLM metacognitive anatomy of multi-turn failures analyzed",
+      "Interpretability needs behavioral grounding, new paper argues"
+    ],
+    "ai-community": [
+      "Devs test 40 prompt injection attacks on AI agents",
+      "'AI fixed the test by skipping it' goes viral on Dev.to",
+      "Strands Agents Hello World on Gemma 4 gains traction",
+      "Bifrost MCP server bridges Claude and Unreal Engine",
+      "4,000 commits for a weather app sparks AI tooling debate",
+      "RAG bot evaluation: 10/10 retrieval still fails downstream tasks"
+    ]
+  }
+}
