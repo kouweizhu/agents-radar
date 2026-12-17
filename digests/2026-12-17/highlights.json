@@ -1,0 +1,134 @@
+{
+  "zh": {
+    "ai-cli": [
+      "Claude Code v2.1.351 drops with 3 releases in 24h",
+      "OpenAI Codex ships 2 new alpha releases (rust-v0.180)",
+      "Gemini CLI hits v0.76.0 nightly build",
+      "Copilot CLI ships 4 releases in rapid succession",
+      "Qwen Code joins CLI ecosystem with 34 PRs",
+      "OpenCode adds 50 new issues in 24h"
+    ],
+    "ai-agents": [
+      "OpenClaw ships v2026.12.15-beta.2 with delivery fix",
+      "Gateway WAL checkpoint bug: 47 comments, P2 severity",
+      "P0 bug: Gateway update hangs on Windows",
+      "OpenClaw v2026.12.13: 162 commits, 121 PRs merged",
+      "OpenClaw ecosystem shows 500 issues and PRs",
+      "Critical macOS Gateway stop fails issue (41 comments)"
+    ],
+    "ai-infra": [
+      "vLLM adds Gemma 4 and DeepSeek V4.1 support",
+      "SGLang gains DeepSeek-V4.1-Flash and Qwen3.8-27B",
+      "LiteLLM releases v1.115.0-rc.1 with new features",
+      "llama.cpp v1.2.0 launches with Clef 2 support",
+      "Unsloth adds GRPO training for Gemma-4 MoE",
+      "Ollama adds Clef 2 and MolmoWeb2 models"
+    ],
+    "ai-trending": [
+      "Decepticon: Autonomous Hacking Agent goes trending",
+      "OpenClaw hits 25k stars, fastest-growing agent",
+      "Dify tops workflow category with AI integration",
+      "Firecrawl and Crawl4ai dominate web scraping",
+      "vLLM-Ascend enables Huawei hardware support",
+      "Skills framework gains 700+ GitHub stars"
+    ],
+    "ai-web": [
+      "Anthropic publishes Model Hardware Standard preview",
+      "Anthropic updates AI alignment risk assessment",
+      "Security: Russia using AI for recruitment operations",
+      "Anthropic releases economic AI impact report",
+      "Arm partnership announced for hardware standard",
+      "New policy principles for AI evaluators published"
+    ],
+    "ai-hn": [
+      "Google releases Gemini Live 1 and Titanium models",
+      "DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra",
+      "Show HN: 80-year-old builds AI wisdom playground",
+      "Meta releases Muse Ember 1.1 model",
+      "AI undermines research on effective problem solving",
+      "Muse Ember 1.1 shows strong community engagement"
+    ],
+    "ai-arxiv": [
+      "New speech language model self-distillation paper",
+      "Tcell: Gradient alignment for safe LLM fine-tuning",
+      "Selective memory mechanisms in attention layers",
+      "New approach to preventing loss of plasticity",
+      "Rubik's cube study reveals LLM reasoning complexity",
+      "Agent-based math research beats human benchmark"
+    ],
+    "ai-community": [
+      "Will MCP Apps Kill the Web? gets 95 reactions",
+      "Nobody Orders the Documentation goes viral",
+      "Testing AI: Why one search source never answered",
+      "Twenty Runs per Case: Evaluating ADK agents",
+      "31 Skills, Zero Lockfiles: Agent architecture guide",
+      "I trapped an AI agent in a dungeon for testing"
+    ]
+  },
+  "en": {
+    "ai-cli": [
+      "Claude Code v2.1.351 drops with 3 releases in 24h",
+      "OpenAI Codex ships 2 new alpha releases (rust-v0.180)",
+      "Gemini CLI hits v0.76.0 nightly build",
+      "Copilot CLI ships 4 releases in rapid succession",
+      "Qwen Code joins CLI ecosystem with 34 PRs",
+      "OpenCode adds 50 new issues in 24h"
+    ],
+    "ai-agents": [
+      "OpenClaw ships v2026.12.15-beta.2 with delivery fix",
+      "Gateway WAL checkpoint bug: 47 comments, P2 severity",
+      "P0 bug: Gateway update hangs on Windows",
+      "OpenClaw v2026.12.13: 162 commits, 121 PRs merged",
+      "OpenClaw ecosystem shows 500 issues and PRs",
+      "Critical macOS Gateway stop fails issue (41 comments)"
+    ],
+    "ai-infra": [
+      "vLLM adds Gemma 4 and DeepSeek V4.1 support",
+      "SGLang gains DeepSeek-V4.1-Flash and Qwen3.8-27B",
+      "LiteLLM releases v1.115.0-rc.1 with new features",
+      "llama.cpp v1.2.0 launches with Clef 2 support",
+      "Unsloth adds GRPO training for Gemma-4 MoE",
+      "Ollama adds Clef 2 and MolmoWeb2 models"
+    ],
+    "ai-trending": [
+      "Decepticon: Autonomous Hacking Agent goes trending",
+      "OpenClaw hits 25k stars, fastest-growing agent",
+      "Dify tops workflow category with AI integration",
+      "Firecrawl and Crawl4ai dominate web scraping",
+      "vLLM-Ascend enables Huawei hardware support",
+      "Skills framework gains 700+ GitHub stars"
+    ],
+    "ai-web": [
+      "Anthropic publishes Model Hardware Standard preview",
+      "Anthropic updates AI alignment risk assessment",
+      "Security: Russia using AI for recruitment operations",
+      "Anthropic releases economic AI impact report",
+      "Arm partnership announced for hardware standard",
+      "New policy principles for AI evaluators published"
+    ],
+    "ai-hn": [
+      "Google releases Gemini Live 1 and Titanium models",
+      "DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra",
+      "Show HN: 80-year-old builds AI wisdom playground",
+      "Meta releases Muse Ember 1.1 model",
+      "AI undermines research on effective problem solving",
+      "Muse Ember 1.1 shows strong community engagement"
+    ],
+    "ai-arxiv": [
+      "New speech language model self-distillation paper",
+      "Tcell: Gradient alignment for safe LLM fine-tuning",
+      "Selective memory mechanisms in attention layers",
+      "New approach to preventing loss of plasticity",
+      "Rubik's cube study reveals LLM reasoning complexity",
+      "Agent-based math research beats human benchmark"
+    ],
+    "ai-community": [
+      "Will MCP Apps Kill the Web? gets 95 reactions",
+      "Nobody Orders the Documentation goes viral",
+      "Testing AI: Why one search source never answered",
+      "Twenty Runs per Case: Evaluating ADK agents",
+      "31 Skills, Zero Lockfiles: Agent architecture guide",
+      "I trapped an AI agent in a dungeon for testing"
+    ]
+  }
+}
