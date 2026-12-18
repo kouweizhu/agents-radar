@@ -1,0 +1,134 @@
+{
+  "zh": {
+    "ai-cli": [
+      "OpenAI Codex ships rust-v0.179.0 with 46 PRs merged",
+      "GitHub Copilot CLI rapid patches to v1.0.129-4",
+      "OpenCode v2.6.3 migrates codebase to Rune",
+      "Claude Code v2.1.352 ships to production",
+      "Gemini CLI v0.76.0-nightly sees 46 PRs in 24h",
+      "Anthropic publishes Claude Code Skills repo"
+    ],
+    "ai-agents": [
+      "OpenClaw v2026.12.15-beta.3 fixes Gateway startup bugs",
+      "v2026.12.14 release: 177 commits, 104 PRs, 44 contributors",
+      "500 issues and 500 PRs updated in the last 24h",
+      "P1: Gateway state DB WAL auto-checkpoint stalls",
+      "P1: Reduce Gateway ARM64 memory on constrained hosts",
+      "macOS Gateway unresponsive regressions reported"
+    ],
+    "ai-infra": [
+      "vLLM RFC: mm_device_do_normalize proposal active",
+      "SGLang debuts HiCache on-demand load-back feature",
+      "llama.cpp gates U gate/Up/Swiglu fusion merged",
+      "Ollama v0.5.9 adds Windows NPU support",
+      "LiteLLM supports 200+ LLM APIs via unified interface",
+      "Unsloth enables 4-bit fine-tuning on 70B models"
+    ],
+    "ai-trending": [
+      "mattpocock/skills hits 6.5k stars as agent framework",
+      "commaai/openpilot 1.0 released after 8 years",
+      "OpenRouter reaches 3.3k stars for unified LLM API",
+      "Show HN: ML engineer agent tops OpenAI MLE-bench",
+      "Google Gemini skills repo joins ecosystem",
+      "Dify overtakes LangGraph with 80k GitHub stars"
+    ],
+    "ai-web": [
+      "Anthropic publishes FlashProve: provable inference for LLMs",
+      "Anthropic advances cryptographic proof of AI model inference",
+      "OpenAI releases Enterprise Signals download guide",
+      "OpenAI publishes Pbc Impact Report 2026",
+      "FlashProve enables verifiable model response attestation",
+      "Anthropic research spans 526 sitemap articles total"
+    ],
+    "ai-hn": [
+      "Mistral 5 Nano and Flash top HN with 955 points",
+      "openpilot 1.0 scores 1123 points on HN",
+      "Google suspends GCP project over Gemini ToS violation",
+      "Gemini Titanium launches on HN with 737 points",
+      "Native Rune desktop apps replace Electron on HN",
+      "Claude Conjectures: 259 HN comments on AI math"
+    ],
+    "ai-arxiv": [
+      "MOSAIC benchmarks late-bound robotic manipulation",
+      "Reckless Self-Improvement: measuring AI trust with AI dev",
+      "Mind and Hand unifies visual imagination and tool use",
+      "Show HN: ML engineer agent tops OpenAI MLE-bench",
+      "SPAL-EU measures multilingual alignment at scale",
+      "LLMs and brain activation patterns: are we aligned?"
+    ],
+    "ai-community": [
+      "Dev.to: Less Is More—third cup of AI productivity",
+      "Dev.to: AI support bot on local model—what broke",
+      "Dev.to: AI-guardrails for JVM projects shared",
+      "Lobste.rs: A Language For Nobody scores 76",
+      "Dev.to: Semantic cache hit is not a permission check",
+      "Dev.to: Debugging the On-Call Agent on Lobste.rs"
+    ]
+  },
+  "en": {
+    "ai-cli": [
+      "OpenAI Codex ships rust-v0.179.0 with 46 PRs merged",
+      "GitHub Copilot CLI rapid patches to v1.0.129-4",
+      "OpenCode v2.6.3 migrates codebase to Rune",
+      "Claude Code v2.1.352 ships to production",
+      "Gemini CLI v0.76.0-nightly sees 46 PRs in 24h",
+      "Anthropic publishes Claude Code Skills repo"
+    ],
+    "ai-agents": [
+      "OpenClaw v2026.12.15-beta.3 fixes Gateway startup bugs",
+      "v2026.12.14 release: 177 commits, 104 PRs, 44 contributors",
+      "500 issues and 500 PRs updated in the last 24h",
+      "P1: Gateway state DB WAL auto-checkpoint stalls",
+      "P1: Reduce Gateway ARM64 memory on constrained hosts",
+      "macOS Gateway unresponsive regressions reported"
+    ],
+    "ai-infra": [
+      "vLLM RFC: mm_device_do_normalize proposal active",
+      "SGLang debuts HiCache on-demand load-back feature",
+      "llama.cpp gates U gate/Up/Swiglu fusion merged",
+      "Ollama v0.5.9 adds Windows NPU support",
+      "LiteLLM supports 200+ LLM APIs via unified interface",
+      "Unsloth enables 4-bit fine-tuning on 70B models"
+    ],
+    "ai-trending": [
+      "mattpocock/skills hits 6.5k stars as agent framework",
+      "commaai/openpilot 1.0 released after 8 years",
+      "OpenRouter reaches 3.3k stars for unified LLM API",
+      "Show HN: ML engineer agent tops OpenAI MLE-bench",
+      "Google Gemini skills repo joins ecosystem",
+      "Dify overtakes LangGraph with 80k GitHub stars"
+    ],
+    "ai-web": [
+      "Anthropic publishes FlashProve: provable inference for LLMs",
+      "Anthropic advances cryptographic proof of AI model inference",
+      "OpenAI releases Enterprise Signals download guide",
+      "OpenAI publishes Pbc Impact Report 2026",
+      "FlashProve enables verifiable model response attestation",
+      "Anthropic research spans 526 sitemap articles total"
+    ],
+    "ai-hn": [
+      "Mistral 5 Nano and Flash top HN with 955 points",
+      "openpilot 1.0 scores 1123 points on HN",
+      "Google suspends GCP project over Gemini ToS violation",
+      "Gemini Titanium launches on HN with 737 points",
+      "Native Rune desktop apps replace Electron on HN",
+      "Claude Conjectures: 259 HN comments on AI math"
+    ],
+    "ai-arxiv": [
+      "MOSAIC benchmarks late-bound robotic manipulation",
+      "Reckless Self-Improvement: measuring AI trust with AI dev",
+      "Mind and Hand unifies visual imagination and tool use",
+      "Show HN: ML engineer agent tops OpenAI MLE-bench",
+      "SPAL-EU measures multilingual alignment at scale",
+      "LLMs and brain activation patterns: are we aligned?"
+    ],
+    "ai-community": [
+      "Dev.to: Less Is More—third cup of AI productivity",
+      "Dev.to: AI support bot on local model—what broke",
+      "Dev.to: AI-guardrails for JVM projects shared",
+      "Lobste.rs: A Language For Nobody scores 76",
+      "Dev.to: Semantic cache hit is not a permission check",
+      "Dev.to: Debugging the On-Call Agent on Lobste.rs"
+    ]
+  }
+}
