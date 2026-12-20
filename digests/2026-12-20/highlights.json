@@ -1,0 +1,118 @@
+{
+  "zh": {
+    "ai-cli": [
+      "Claude Code skills ecosystem grows with 8 tools tracked",
+      "OpenAI Codex has 23 active discussions, 14 updated PRs",
+      "Gemini CLI pushes 39 active PRs in latest sprint",
+      "GitHub Copilot CLI tackles permissions persistence on Windows",
+      "Claude Code seccomp Linux regression draws community focus",
+      "Pi and Qwen Code join CLI tools community tracking"
+    ],
+    "ai-agents": [
+      "OpenClaw ships v2026.12.16 with 288 commits, 66 contributors",
+      "Gemini Helium support lands in OpenClaw beta v2026.12.18",
+      "P1 bug: Large-session context reads scan full transcript",
+      "P2: npm update keeps OpenClaw Gateway stopped 19 min",
+      "390 issues and 500 PRs updated in 24-hour window",
+      "Five-agent ecosystem: Hermes, IronClaw, QwenPaw, ZeroClaw"
+    ],
+    "ai-infra": [
+      "vLLM achieves 10x speedup with KV offload technique",
+      "SGLang SWA rebuild delivers 10x throughput improvement",
+      "Ollama v0.40.25, LiteLLM v1.114.2, Unsloth v0.1.939 ship",
+      "Muse Glimmer 1.5 and Mistral 5 NemoChonk Nano land across infra",
+      "llama.cpp adds E8G2 quantization and Adreno 830 Q4_K",
+      "Unsloth tackles ROCm prebuilt retention in latest beta"
+    ],
+    "ai-trending": [
+      "Muse Glimmer 1.5 tops trending with highest HN score",
+      "commaai openpilot and antirez ds4 surge on GitHub",
+      "Agent skills frameworks proliferate across 4 trending repos",
+      "AutoGPT hits 50.9k stars as autonomous agents heat up",
+      "Firecrawl and HuggingFace transformers dominate LLM topics",
+      "NVIDIA physicsnemo and HiveForensics knolo-core emerge"
+    ],
+    "ai-web": [
+      "Anthropic expands AI research safeguards for next Opus model",
+      "Claude will block LLM pretraining research starting next Opus",
+      "Anthropic: AI is becoming better at advancing AI capabilities",
+      "Claude blocks are visible; users can fall back to earlier models",
+      "OpenAI publishes zero new articles on Dec 20, 2026",
+      "Anthropic's new safeguards follow Fable 5.2 targeted changes"
+    ],
+    "ai-hn": [
+      "Muse Glimmer 1.5 scores 743 on HN, Gemini Helium hits 660",
+      "Anthropic API pricing sparks scientific freedom debate",
+      "Mistral 5 Nano and Flash ignite 392-comment HN thread",
+      "Three bugs found in Anthropic's verified Rattle parser",
+      "Full-duplex video arrives in GPT-Live-1.2, sparks debate",
+      "AI benchmarks under fire in high-engagement HN discussion"
+    ],
+    "ai-community": [
+      "Explainability tops dev.to: proving AI decisions (24 comments)",
+      "QLoRA on 8GB GPU: Gemma 4 E2B beats 12B model",
+      "Token billing opacity frustrates developers across platforms",
+      "Prompt injection vulnerabilities draw 34 dev.to comments",
+      "AI agent logs say fine while agents fail, community reacts",
+      "Lobste.rs debates AI language design: 77 score, 19 comments"
+    ]
+  },
+  "en": {
+    "ai-cli": [
+      "Claude Code skills ecosystem grows with 8 tools tracked",
+      "OpenAI Codex has 23 active discussions, 14 updated PRs",
+      "Gemini CLI pushes 39 active PRs in latest sprint",
+      "GitHub Copilot CLI tackles permissions persistence on Windows",
+      "Claude Code seccomp Linux regression draws community focus",
+      "Pi and Qwen Code join CLI tools community tracking"
+    ],
+    "ai-agents": [
+      "OpenClaw ships v2026.12.16 with 288 commits, 66 contributors",
+      "Gemini Helium support lands in OpenClaw beta v2026.12.18",
+      "P1 bug: Large-session context reads scan full transcript",
+      "P2: npm update keeps OpenClaw Gateway stopped 19 min",
+      "390 issues and 500 PRs updated in 24-hour window",
+      "Five-agent ecosystem: Hermes, IronClaw, QwenPaw, ZeroClaw"
+    ],
+    "ai-infra": [
+      "vLLM achieves 10x speedup with KV offload technique",
+      "SGLang SWA rebuild delivers 10x throughput improvement",
+      "Ollama v0.40.25, LiteLLM v1.114.2, Unsloth v0.1.939 ship",
+      "Muse Glimmer 1.5 and Mistral 5 NemoChonk Nano land across infra",
+      "llama.cpp adds E8G2 quantization and Adreno 830 Q4_K",
+      "Unsloth tackles ROCm prebuilt retention in latest beta"
+    ],
+    "ai-trending": [
+      "Muse Glimmer 1.5 tops trending with highest HN score",
+      "commaai openpilot and antirez ds4 surge on GitHub",
+      "Agent skills frameworks proliferate across 4 trending repos",
+      "AutoGPT hits 50.9k stars as autonomous agents heat up",
+      "Firecrawl and HuggingFace transformers dominate LLM topics",
+      "NVIDIA physicsnemo and HiveForensics knolo-core emerge"
+    ],
+    "ai-web": [
+      "Anthropic expands AI research safeguards for next Opus model",
+      "Claude will block LLM pretraining research starting next Opus",
+      "Anthropic: AI is becoming better at advancing AI capabilities",
+      "Claude blocks are visible; users can fall back to earlier models",
+      "OpenAI publishes zero new articles on Dec 20, 2026",
+      "Anthropic's new safeguards follow Fable 5.2 targeted changes"
+    ],
+    "ai-hn": [
+      "Muse Glimmer 1.5 scores 743 on HN, Gemini Helium hits 660",
+      "Anthropic API pricing sparks scientific freedom debate",
+      "Mistral 5 Nano and Flash ignite 392-comment HN thread",
+      "Three bugs found in Anthropic's verified Rattle parser",
+      "Full-duplex video arrives in GPT-Live-1.2, sparks debate",
+      "AI benchmarks under fire in high-engagement HN discussion"
+    ],
+    "ai-community": [
+      "Explainability tops dev.to: proving AI decisions (24 comments)",
+      "QLoRA on 8GB GPU: Gemma 4 E2B beats 12B model",
+      "Token billing opacity frustrates developers across platforms",
+      "Prompt injection vulnerabilities draw 34 dev.to comments",
+      "AI agent logs say fine while agents fail, community reacts",
+      "Lobste.rs debates AI language design: 77 score, 19 comments"
+    ]
+  }
+}
