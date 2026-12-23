@@ -1,0 +1,134 @@
+{
+  "zh": {
+    "ai-cli": [
+      "Claude Code v2.1.356 patches Windows console flashing bug",
+      "Pi agent toolkit enters CLI space with anomaly detection",
+      "Qwen Code adds Qwen2.5-Coder-32B support",
+      "Claude Code Skills v1.3.1 ships 8 new skills",
+      "Gemini CLI sandboxing reliability under community scrutiny",
+      "GitHub Copilot CLI v1.0.130 rapid-fire patches"
+    ],
+    "ai-agents": [
+      "OpenClaw v2026.12.21-beta.1 drops ID features and Side Chat",
+      "npm update Gateway stalls hit 19min—top community issue",
+      "Gateway restart leaves agents \"degraded\" for 17+ commenters",
+      "OpenClaw hits 2,221 merged PRs milestone",
+      "Plugin loads recopy packages—18-comment thread",
+      "Hermes Agent surpasses 1,400 GitHub stars"
+    ],
+    "ai-infra": [
+      "Qwen4-35B-A3B named cross-platform emerging benchmark",
+      "SGLang v1.0.1 ships NVLink peer KV sharing",
+      "Ollama adds Qwen4-35B-A3B at day-0 launch",
+      "llama.cpp fixes Qwen2.5-Coder-32B garbled output",
+      "Unsloth claims 3.5x speedup on Qwen4-A3B fine-tuning",
+      "LiteLLM v1.63.10 adds granular cost tracking per model"
+    ],
+    "ai-trending": [
+      "NVIDIA/NOCA: AI agent for autonomous computer use",
+      "deepseek-ai/3FS: distributed FS for AI training data",
+      "NVIDIA/garak: LLM vulnerability scanner hits trending",
+      "alibaba/open-code-review: AI-assisted code review tool",
+      "Agentic Awesome Skills: 3,913+ AI agent skills curated",
+      "Vibe-Trading: open trading agent framework launches"
+    ],
+    "ai-web": [
+      "Anthropic publishes 6 research articles in 24h",
+      "Anthropic reveals median AI agent use grew 100x in 2026",
+      "OpenAI Safety Cases update published Dec 22",
+      "Anthropic: FlashProve efficiency improvements detailed",
+      "OpenAI announces Canada office opening",
+      "Anthropic: Multi-agent research system architecture explained"
+    ],
+    "ai-hn": [
+      "Mistral Discovery brings frontier AI to scientists",
+      "Google claims Gemini back at frontier performance",
+      "Anthropic reportedly in talks for $3.5B robotics deal",
+      "OpenRouter launches \"Verified ZDR\" for ZDMs",
+      "Ask HN: Are there adults in AI labs? Heated debate",
+      "Hacker News debates governing by AI corporations"
+    ],
+    "ai-arxiv": [
+      "Paper: Self-persisting prompt injection attacks on LLMs",
+      "Bayesian ranking: New method for LLM leaderboard evaluation",
+      "HILT: Teaching LLMs hazard-informed safety behaviors",
+      "LEAH: Jointly training LLM agents via shared context",
+      "CK-Red: Red-teaming voice agents via adversarial cases",
+      "Rattle: New programming language for LLM interactions"
+    ],
+    "ai-community": [
+      "AI agent given AWS delete rights goes viral on Dev.to",
+      "Security flaw found in AI gift agent product page parsing",
+      "Dev.to debates AI's role in sprint planning changes",
+      "Lobste.rs: Position paper on AI in programming language theory",
+      "Analog computing \"comeback\" trends on Dev.to",
+      "Devin AI coding assistant launches on iOS"
+    ]
+  },
+  "en": {
+    "ai-cli": [
+      "Claude Code v2.1.356 patches Windows console flashing bug",
+      "Pi agent toolkit enters CLI space with anomaly detection",
+      "Qwen Code adds Qwen2.5-Coder-32B support",
+      "Claude Code Skills v1.3.1 ships 8 new skills",
+      "Gemini CLI sandboxing reliability under community scrutiny",
+      "GitHub Copilot CLI v1.0.130 rapid-fire patches"
+    ],
+    "ai-agents": [
+      "OpenClaw v2026.12.21-beta.1 drops ID features and Side Chat",
+      "npm update Gateway stalls hit 19min—top community issue",
+      "Gateway restart leaves agents \"degraded\" for 17+ commenters",
+      "OpenClaw hits 2,221 merged PRs milestone",
+      "Plugin loads recopy packages—18-comment thread",
+      "Hermes Agent surpasses 1,400 GitHub stars"
+    ],
+    "ai-infra": [
+      "Qwen4-35B-A3B named cross-platform emerging benchmark",
+      "SGLang v1.0.1 ships NVLink peer KV sharing",
+      "Ollama adds Qwen4-35B-A3B at day-0 launch",
+      "llama.cpp fixes Qwen2.5-Coder-32B garbled output",
+      "Unsloth claims 3.5x speedup on Qwen4-A3B fine-tuning",
+      "LiteLLM v1.63.10 adds granular cost tracking per model"
+    ],
+    "ai-trending": [
+      "NVIDIA/NOCA: AI agent for autonomous computer use",
+      "deepseek-ai/3FS: distributed FS for AI training data",
+      "NVIDIA/garak: LLM vulnerability scanner hits trending",
+      "alibaba/open-code-review: AI-assisted code review tool",
+      "Agentic Awesome Skills: 3,913+ AI agent skills curated",
+      "Vibe-Trading: open trading agent framework launches"
+    ],
+    "ai-web": [
+      "Anthropic publishes 6 research articles in 24h",
+      "Anthropic reveals median AI agent use grew 100x in 2026",
+      "OpenAI Safety Cases update published Dec 22",
+      "Anthropic: FlashProve efficiency improvements detailed",
+      "OpenAI announces Canada office opening",
+      "Anthropic: Multi-agent research system architecture explained"
+    ],
+    "ai-hn": [
+      "Mistral Discovery brings frontier AI to scientists",
+      "Google claims Gemini back at frontier performance",
+      "Anthropic reportedly in talks for $3.5B robotics deal",
+      "OpenRouter launches \"Verified ZDR\" for ZDMs",
+      "Ask HN: Are there adults in AI labs? Heated debate",
+      "Hacker News debates governing by AI corporations"
+    ],
+    "ai-arxiv": [
+      "Paper: Self-persisting prompt injection attacks on LLMs",
+      "Bayesian ranking: New method for LLM leaderboard evaluation",
+      "HILT: Teaching LLMs hazard-informed safety behaviors",
+      "LEAH: Jointly training LLM agents via shared context",
+      "CK-Red: Red-teaming voice agents via adversarial cases",
+      "Rattle: New programming language for LLM interactions"
+    ],
+    "ai-community": [
+      "AI agent given AWS delete rights goes viral on Dev.to",
+      "Security flaw found in AI gift agent product page parsing",
+      "Dev.to debates AI's role in sprint planning changes",
+      "Lobste.rs: Position paper on AI in programming language theory",
+      "Analog computing \"comeback\" trends on Dev.to",
+      "Devin AI coding assistant launches on iOS"
+    ]
+  }
+}
