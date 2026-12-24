@@ -1,0 +1,134 @@
+{
+  "zh": {
+    "ai-cli": [
+      "Claude Code v2.1.357 ships with Skills extension system",
+      "OpenAI Codex alpha adds multi-account support",
+      "Gemini CLI brings MCP integration to Google's tool",
+      "OpenCode preview release enables agentic workflows",
+      "GitHub Copilot CLI gains MCP support for all platforms",
+      "Qwen Code joins CLI race with active development"
+    ],
+    "ai-agents": [
+      "OpenClaw ships 2 releases with rollback safety fixes",
+      "P0/P1 regressions surface around plugin loading",
+      "v2026.12.19 lands with 295 commits and 98 contributors",
+      "OpenClaw sees 500 issues and 500 PRs updated today",
+      "Hermes Agent and IronClaw expand multi-agent ecosystem",
+      "QwenPaw and ZeroClaw drive agent diversity"
+    ],
+    "ai-infra": [
+      "RTX 5090 support lands across vLLM and SGLang",
+      "SGLang ships diffusion VAE optimization for images",
+      "Ollama 0.5.9 syncs major llama.cpp updates",
+      "vLLM targets batch invariance and Blackwell GPU perf",
+      "LiteLLM adds DeepSeek-V4 to multi-model gateway",
+      "Unsloth releases 2026.12 update for fine-tuning"
+    ],
+    "ai-trending": [
+      "vLLM dominates AI infrastructure on GitHub Trending",
+      "n8n adds AI agents to workflow automation",
+      "OpenAI Swarm hits 10k stars as agent framework",
+      "AI agents dominate all 5 GitHub topic categories",
+      "RAG and vector DB frameworks surge in searches",
+      "Mistral AI and Qwen open models drive community growth"
+    ],
+    "ai-web": [
+      "Anthropic publishes Lean math formalization research",
+      "OpenAI releases surprising agent behavior findings",
+      "OSS Scanner patches 21k+ issues across 594 projects",
+      "Claude Code Skills featured in new documentation",
+      "Formal verification meets open-source security tooling",
+      "Academic-industry collaboration in math formalization"
+    ],
+    "ai-hn": [
+      "Software singularity post triggers 400+ comment debate",
+      "OpenAI model degradation claims spark community fury",
+      "Claude Code benchmarks show strong HN engagement",
+      "DeepSeek pricing forces Anthropic regulatory response",
+      "UK judiciary shares official AI usage guidelines",
+      "Cloudflare policy blocks AI training data scraping"
+    ],
+    "ai-arxiv": [
+      "Nested-MoE paper explores memory-scalable MoE",
+      "Basil introduces reasoning diffusion language model",
+      "Focal Credit Assignment offers new RL approach",
+      "PurpAgent targets security reasoning in coding agents",
+      "50 papers span cs.AI, cs.CL, cs.LG today",
+      "AI agents and inference optimization dominate research"
+    ],
+    "ai-community": [
+      "Devs share Gitmas stories: holiday AI gift guide",
+      "Agent degrades at specific turns sparks viral discussion",
+      "Claude Code adoption drives practical Dev.to content",
+      "MCP emerges as standard for AI tool integration",
+      "AI security tools see strong community interest",
+      "Agent testing and reliability dominate discussions"
+    ]
+  },
+  "en": {
+    "ai-cli": [
+      "Claude Code v2.1.357 ships with Skills extension system",
+      "OpenAI Codex alpha adds multi-account support",
+      "Gemini CLI brings MCP integration to Google's tool",
+      "OpenCode preview release enables agentic workflows",
+      "GitHub Copilot CLI gains MCP support for all platforms",
+      "Qwen Code joins CLI race with active development"
+    ],
+    "ai-agents": [
+      "OpenClaw ships 2 releases with rollback safety fixes",
+      "P0/P1 regressions surface around plugin loading",
+      "v2026.12.19 lands with 295 commits and 98 contributors",
+      "OpenClaw sees 500 issues and 500 PRs updated today",
+      "Hermes Agent and IronClaw expand multi-agent ecosystem",
+      "QwenPaw and ZeroClaw drive agent diversity"
+    ],
+    "ai-infra": [
+      "RTX 5090 support lands across vLLM and SGLang",
+      "SGLang ships diffusion VAE optimization for images",
+      "Ollama 0.5.9 syncs major llama.cpp updates",
+      "vLLM targets batch invariance and Blackwell GPU perf",
+      "LiteLLM adds DeepSeek-V4 to multi-model gateway",
+      "Unsloth releases 2026.12 update for fine-tuning"
+    ],
+    "ai-trending": [
+      "vLLM dominates AI infrastructure on GitHub Trending",
+      "n8n adds AI agents to workflow automation",
+      "OpenAI Swarm hits 10k stars as agent framework",
+      "AI agents dominate all 5 GitHub topic categories",
+      "RAG and vector DB frameworks surge in searches",
+      "Mistral AI and Qwen open models drive community growth"
+    ],
+    "ai-web": [
+      "Anthropic publishes Lean math formalization research",
+      "OpenAI releases surprising agent behavior findings",
+      "OSS Scanner patches 21k+ issues across 594 projects",
+      "Claude Code Skills featured in new documentation",
+      "Formal verification meets open-source security tooling",
+      "Academic-industry collaboration in math formalization"
+    ],
+    "ai-hn": [
+      "Software singularity post triggers 400+ comment debate",
+      "OpenAI model degradation claims spark community fury",
+      "Claude Code benchmarks show strong HN engagement",
+      "DeepSeek pricing forces Anthropic regulatory response",
+      "UK judiciary shares official AI usage guidelines",
+      "Cloudflare policy blocks AI training data scraping"
+    ],
+    "ai-arxiv": [
+      "Nested-MoE paper explores memory-scalable MoE",
+      "Basil introduces reasoning diffusion language model",
+      "Focal Credit Assignment offers new RL approach",
+      "PurpAgent targets security reasoning in coding agents",
+      "50 papers span cs.AI, cs.CL, cs.LG today",
+      "AI agents and inference optimization dominate research"
+    ],
+    "ai-community": [
+      "Devs share Gitmas stories: holiday AI gift guide",
+      "Agent degrades at specific turns sparks viral discussion",
+      "Claude Code adoption drives practical Dev.to content",
+      "MCP emerges as standard for AI tool integration",
+      "AI security tools see strong community interest",
+      "Agent testing and reliability dominate discussions"
+    ]
+  }
+}
