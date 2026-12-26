@@ -1,0 +1,118 @@
+{
+  "zh": {
+    "ai-cli": [
+      "Claude Code leads with 50 issues updated in 24h",
+      "OpenAI Codex v0.181.0-alpha.22 released",
+      "Gemini CLI v0.2.5 shipped with new features",
+      "OpenCode v1.10.0-rc.1 now available",
+      "Qwen Code v1.7.2 released by Qwen team",
+      "Windows platform support requested across tools"
+    ],
+    "ai-agents": [
+      "OpenClaw hits 500 issues and 500 PRs active",
+      "v2026.12.24-beta.1 preserves chats on rollback",
+      "Gateway blocks minutes on large plugin capture",
+      "SQLite WAL corruption fixed in latest patch",
+      "Memory leak: ~0.1 GiB/h RSS growth reported",
+      "npm update stalls Gateway for ~19 minutes"
+    ],
+    "ai-infra": [
+      "vLLM v0.36.0 released with Qwen4 MoE support",
+      "SGLang adds DeepSeek-V4.1 image support",
+      "KV offloading emerges as major focus area",
+      "MXFP4 quantization support across backends",
+      "Ollama 50 PRs merged in 24h activity surge",
+      "Ascend NPU support gaining traction in llama.cpp"
+    ],
+    "ai-trending": [
+      "dsh-Go agent framework hits GitHub trending",
+      "OpenUI generative UI standard gains traction",
+      "litellm tops AI Gateway category on GitHub",
+      "Rogue edits open-weight models without refusals",
+      "Monty Rust sandbox enabling secure AI execution",
+      "Perplexity shares session speed optimization details"
+    ],
+    "ai-arxiv": [
+      "RSIBench evaluates AI agent harness improvement",
+      "Multi-agent Ramulus tackles research automation",
+      "LLM-as-Judge biases under academic scrutiny",
+      "Safety-gated recursive self-improvement proposed",
+      "3DGameAgentBench benchmarks coding agents",
+      "Budgeted Policy Leases enable safe abstention"
+    ],
+    "ai-hn": [
+      "Claude Opus 5.6 takes #1 on Artificial Analysis Index",
+      "Bash called the only tool a coding agent needs",
+      "Evil Attractor States paper dominates HN discussion",
+      "Perplexity details session speed optimization",
+      "Washington open-source AI fight organizing begins",
+      "Firecracker vs GVisor sandbox comparison for agents"
+    ],
+    "ai-community": [
+      "Devs debate: AI agents lack completion checks",
+      "LLM judges under fire on Dev.to (30 comments)",
+      "AI detector false positives investigated by dev",
+      "Grug Brained AI-Developer resonates on Lobste.rs",
+      "AI handoff failures still plague agent workflows",
+      "Private AI homelab interest growing on HN"
+    ]
+  },
+  "en": {
+    "ai-cli": [
+      "Claude Code leads with 50 issues updated in 24h",
+      "OpenAI Codex v0.181.0-alpha.22 released",
+      "Gemini CLI v0.2.5 shipped with new features",
+      "OpenCode v1.10.0-rc.1 now available",
+      "Qwen Code v1.7.2 released by Qwen team",
+      "Windows platform support requested across tools"
+    ],
+    "ai-agents": [
+      "OpenClaw hits 500 issues and 500 PRs active",
+      "v2026.12.24-beta.1 preserves chats on rollback",
+      "Gateway blocks minutes on large plugin capture",
+      "SQLite WAL corruption fixed in latest patch",
+      "Memory leak: ~0.1 GiB/h RSS growth reported",
+      "npm update stalls Gateway for ~19 minutes"
+    ],
+    "ai-infra": [
+      "vLLM v0.36.0 released with Qwen4 MoE support",
+      "SGLang adds DeepSeek-V4.1 image support",
+      "KV offloading emerges as major focus area",
+      "MXFP4 quantization support across backends",
+      "Ollama 50 PRs merged in 24h activity surge",
+      "Ascend NPU support gaining traction in llama.cpp"
+    ],
+    "ai-trending": [
+      "dsh-Go agent framework hits GitHub trending",
+      "OpenUI generative UI standard gains traction",
+      "litellm tops AI Gateway category on GitHub",
+      "Rogue edits open-weight models without refusals",
+      "Monty Rust sandbox enabling secure AI execution",
+      "Perplexity shares session speed optimization details"
+    ],
+    "ai-arxiv": [
+      "RSIBench evaluates AI agent harness improvement",
+      "Multi-agent Ramulus tackles research automation",
+      "LLM-as-Judge biases under academic scrutiny",
+      "Safety-gated recursive self-improvement proposed",
+      "3DGameAgentBench benchmarks coding agents",
+      "Budgeted Policy Leases enable safe abstention"
+    ],
+    "ai-hn": [
+      "Claude Opus 5.6 takes #1 on Artificial Analysis Index",
+      "Bash called the only tool a coding agent needs",
+      "Evil Attractor States paper dominates HN discussion",
+      "Perplexity details session speed optimization",
+      "Washington open-source AI fight organizing begins",
+      "Firecracker vs GVisor sandbox comparison for agents"
+    ],
+    "ai-community": [
+      "Devs debate: AI agents lack completion checks",
+      "LLM judges under fire on Dev.to (30 comments)",
+      "AI detector false positives investigated by dev",
+      "Grug Brained AI-Developer resonates on Lobste.rs",
+      "AI handoff failures still plague agent workflows",
+      "Private AI homelab interest growing on HN"
+    ]
+  }
+}
