@@ -1,0 +1,118 @@
+{
+  "zh": {
+    "ai-cli": [
+      "OpenAI Codex shipped 2 new alpha releases (rust-v0.181.0-alpha.23/24)",
+      "Claude Code Skills launched by Anthropic",
+      "Gemini CLI merged 16+ PRs in 24h",
+      "OpenAI Codex merged 17 PRs (all from copyberry bot)",
+      "Claude Code faces strong Windows platform concerns",
+      "OpenAI Codex active rate limit discussions in community"
+    ],
+    "ai-agents": [
+      "OpenClaw: 118 issues and 168 PRs closed in 24h",
+      "OpenClaw Gateway RSS memory growth identified as P0 bug",
+      "OpenClaw session context large reads: 46 comments",
+      "OpenClaw A2A routing breaks after hot reload (P1)",
+      "OpenClaw 500 issues and 500 PRs across ecosystem",
+      "No new releases shipped by any agent project"
+    ],
+    "ai-infra": [
+      "llama.cpp shipped 8 new releases in 24h",
+      "vLLM added ViT CUDA graphs for Qwen3-VL, GLM-V, Kimi K2.5",
+      "vLLM Vulkan GPU backend support landed",
+      "SGLang expanded NPU support (DSpark, AMD gfx950, Apple Silicon)",
+      "LiteLLM added Claude Opus 5.6 on AWS Bedrock",
+      "vLLM KV offload achieves zero overhead"
+    ],
+    "ai-trending": [
+      "Horizon AI news radar trending with 4.5k stars",
+      "Alibaba open-code-review hits 2.7k stars",
+      "Claude Code GitHub Action reaches 2.5k stars",
+      "future-agi LLM evaluation platform at 1.4k stars",
+      "Gemini demolab demos trending at 1.6k stars",
+      "LinkedIn skills Claude automation at 1.3k stars"
+    ],
+    "ai-web": [
+      "Anthropic published math formalization article (Lean)",
+      "Golden library initiative formalizes frontier math",
+      "Anthropic expanding to quantum topology and Langlands",
+      "David Jordan collaboration on cobordism hypothesis",
+      "OpenAI published 0 new articles today",
+      "Anthropic sitemap reached 536 articles total"
+    ],
+    "ai-hn": [
+      "Tokenizer access debate dominates HN (2921 pts, 815 comments)",
+      "Open-source AI lobbying campaign in Washington (1997 pts)",
+      "Claude refuses XSS audit without Defense Access (1770 pts)",
+      "Mistral Discovery: frontier AI for scientists (1592 pts)",
+      "Opus 5.6 provider inconsistency issues (527 pts)",
+      "Firecracker vs GVisor sandbox debate (220 pts)"
+    ],
+    "ai-community": [
+      "Sentry Agent Tracing Challenge trending on Dev.to",
+      "SEO AI agent made 23 out of 24 title errors",
+      "Dev.to authors sharing AI agent failure cases",
+      "LLM patterns evolving in production systems",
+      "AI agents exhibit consistent failure modes",
+      "Programming language theory posts on Lobste.rs"
+    ]
+  },
+  "en": {
+    "ai-cli": [
+      "OpenAI Codex shipped 2 new alpha releases (rust-v0.181.0-alpha.23/24)",
+      "Claude Code Skills launched by Anthropic",
+      "Gemini CLI merged 16+ PRs in 24h",
+      "OpenAI Codex merged 17 PRs (all from copyberry bot)",
+      "Claude Code faces strong Windows platform concerns",
+      "OpenAI Codex active rate limit discussions in community"
+    ],
+    "ai-agents": [
+      "OpenClaw: 118 issues and 168 PRs closed in 24h",
+      "OpenClaw Gateway RSS memory growth identified as P0 bug",
+      "OpenClaw session context large reads: 46 comments",
+      "OpenClaw A2A routing breaks after hot reload (P1)",
+      "OpenClaw 500 issues and 500 PRs across ecosystem",
+      "No new releases shipped by any agent project"
+    ],
+    "ai-infra": [
+      "llama.cpp shipped 8 new releases in 24h",
+      "vLLM added ViT CUDA graphs for Qwen3-VL, GLM-V, Kimi K2.5",
+      "vLLM Vulkan GPU backend support landed",
+      "SGLang expanded NPU support (DSpark, AMD gfx950, Apple Silicon)",
+      "LiteLLM added Claude Opus 5.6 on AWS Bedrock",
+      "vLLM KV offload achieves zero overhead"
+    ],
+    "ai-trending": [
+      "Horizon AI news radar trending with 4.5k stars",
+      "Alibaba open-code-review hits 2.7k stars",
+      "Claude Code GitHub Action reaches 2.5k stars",
+      "future-agi LLM evaluation platform at 1.4k stars",
+      "Gemini demolab demos trending at 1.6k stars",
+      "LinkedIn skills Claude automation at 1.3k stars"
+    ],
+    "ai-web": [
+      "Anthropic published math formalization article (Lean)",
+      "Golden library initiative formalizes frontier math",
+      "Anthropic expanding to quantum topology and Langlands",
+      "David Jordan collaboration on cobordism hypothesis",
+      "OpenAI published 0 new articles today",
+      "Anthropic sitemap reached 536 articles total"
+    ],
+    "ai-hn": [
+      "Tokenizer access debate dominates HN (2921 pts, 815 comments)",
+      "Open-source AI lobbying campaign in Washington (1997 pts)",
+      "Claude refuses XSS audit without Defense Access (1770 pts)",
+      "Mistral Discovery: frontier AI for scientists (1592 pts)",
+      "Opus 5.6 provider inconsistency issues (527 pts)",
+      "Firecracker vs GVisor sandbox debate (220 pts)"
+    ],
+    "ai-community": [
+      "Sentry Agent Tracing Challenge trending on Dev.to",
+      "SEO AI agent made 23 out of 24 title errors",
+      "Dev.to authors sharing AI agent failure cases",
+      "LLM patterns evolving in production systems",
+      "AI agents exhibit consistent failure modes",
+      "Programming language theory posts on Lobste.rs"
+    ]
+  }
+}
