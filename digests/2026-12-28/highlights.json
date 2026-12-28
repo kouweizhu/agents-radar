@@ -1,0 +1,118 @@
+{
+  "zh": {
+    "ai-cli": [
+      "Claude Code shell completions merged for bash/zsh/fish",
+      "OpenAI Codex shipped 8 Rust CLI alphas (v0.181.0-alpha.25-32)",
+      "Gemini CLI P1: subagent recovery and Wayland browser failures",
+      "Copilot CLI focused on Windows network sandbox and path normalization",
+      "Claude Code Skills ecosystem launched by Anthropic",
+      "OpenCode addressing cybersecurity false positives in workflows"
+    ],
+    "ai-agents": [
+      "P0 alert: SQLite WAL corruption affecting OpenClaw sessions",
+      "Gateway RSS memory leak at ~0.1 GiB/hour in OpenClaw",
+      "Plugin loads every package copy on Gateway main thread (P1)",
+      "OpenClaw merged LanceDB group chat memory integration",
+      "Knowledge resume fixed: long chats no longer skip tied messages",
+      "OpenClaw processed 401 issues and 500 PRs in last 24h"
+    ],
+    "ai-infra": [
+      "Unsloth added LTX-2.5, MiniMax-H3, Qwen4, and EXL3 support",
+      "llama.cpp shipped 11 new builds (b13738–b13728) in 24h",
+      "SGLang added Ascend NPU kernel tags and GLM-5.4 support",
+      "vLLM shipped GDN-2 attention mechanism for graph reasoning",
+      "LiteLLM v1.9 proxy update added OpenRouter and Groq endpoints",
+      "vLLM and SGLang both improved KV cache and speculative decoding"
+    ],
+    "ai-trending": [
+      "Open-webui hits 162k stars as top AI web UI on GitHub",
+      "Horizon: open-source AI-powered news radar hits trending",
+      "Ollama crosses 90k stars; local LLM tooling surges",
+      "ECC (330k stars) leads RAG and knowledge retrieval tools",
+      "Firecrawl reaches 96k stars for web-to-LLM extraction",
+      "Agent-Reach (1.6k stars) enables AI agent internet browsing"
+    ],
+    "ai-hn": [
+      "Neural nets in Super Mario Bros. via code execution hits #1",
+      "Nvidia AI chips consume 6–9% of global EUV lithography capacity",
+      "OpenAI proves Birch and Swinnerton-Dyer Conjecture preprint",
+      "US AI compute projected to quintuple by 2028",
+      "Anthropic engineer: Claude should have conditional lethal authority",
+      "New frontier models run on laptop-sized hardware"
+    ],
+    "ai-hf": [
+      "GLM-5.4 and Qwen4-35B-A3B top Hugging Face trending",
+      "Apple released FLiTo: image-to-3D model on Hugging Face",
+      "Lightricks LTX-2.5 text-to-video model debuts on HF",
+      "Neutrino-2 by FermionResearch: reasoning model trending",
+      "NVIDIA Dory 2.0 4B released in BF16 and GGUF formats",
+      "Sauers/daughter-eim1 144B uncensored model sparks debate"
+    ],
+    "ai-community": [
+      "The Grug Brained AI-Developer LLM essay: 59 score, 38 comments",
+      "AI made a query 141x faster, then described a plan that never existed",
+      "I injected 16 bugs into my ML experiment; tests caught only 5",
+      "Tool fragmentation fatigue: 27 reactions on Dev.to",
+      "10 months of local AI in Java: practical deployment write-up",
+      "AI Wrote a Tutorial, I Trashed It and Started Over: 54 reactions"
+    ]
+  },
+  "en": {
+    "ai-cli": [
+      "Claude Code shell completions merged for bash/zsh/fish",
+      "OpenAI Codex shipped 8 Rust CLI alphas (v0.181.0-alpha.25-32)",
+      "Gemini CLI P1: subagent recovery and Wayland browser failures",
+      "Copilot CLI focused on Windows network sandbox and path normalization",
+      "Claude Code Skills ecosystem launched by Anthropic",
+      "OpenCode addressing cybersecurity false positives in workflows"
+    ],
+    "ai-agents": [
+      "P0 alert: SQLite WAL corruption affecting OpenClaw sessions",
+      "Gateway RSS memory leak at ~0.1 GiB/hour in OpenClaw",
+      "Plugin loads every package copy on Gateway main thread (P1)",
+      "OpenClaw merged LanceDB group chat memory integration",
+      "Knowledge resume fixed: long chats no longer skip tied messages",
+      "OpenClaw processed 401 issues and 500 PRs in last 24h"
+    ],
+    "ai-infra": [
+      "Unsloth added LTX-2.5, MiniMax-H3, Qwen4, and EXL3 support",
+      "llama.cpp shipped 11 new builds (b13738–b13728) in 24h",
+      "SGLang added Ascend NPU kernel tags and GLM-5.4 support",
+      "vLLM shipped GDN-2 attention mechanism for graph reasoning",
+      "LiteLLM v1.9 proxy update added OpenRouter and Groq endpoints",
+      "vLLM and SGLang both improved KV cache and speculative decoding"
+    ],
+    "ai-trending": [
+      "Open-webui hits 162k stars as top AI web UI on GitHub",
+      "Horizon: open-source AI-powered news radar hits trending",
+      "Ollama crosses 90k stars; local LLM tooling surges",
+      "ECC (330k stars) leads RAG and knowledge retrieval tools",
+      "Firecrawl reaches 96k stars for web-to-LLM extraction",
+      "Agent-Reach (1.6k stars) enables AI agent internet browsing"
+    ],
+    "ai-hn": [
+      "Neural nets in Super Mario Bros. via code execution hits #1",
+      "Nvidia AI chips consume 6–9% of global EUV lithography capacity",
+      "OpenAI proves Birch and Swinnerton-Dyer Conjecture preprint",
+      "US AI compute projected to quintuple by 2028",
+      "Anthropic engineer: Claude should have conditional lethal authority",
+      "New frontier models run on laptop-sized hardware"
+    ],
+    "ai-hf": [
+      "GLM-5.4 and Qwen4-35B-A3B top Hugging Face trending",
+      "Apple released FLiTo: image-to-3D model on Hugging Face",
+      "Lightricks LTX-2.5 text-to-video model debuts on HF",
+      "Neutrino-2 by FermionResearch: reasoning model trending",
+      "NVIDIA Dory 2.0 4B released in BF16 and GGUF formats",
+      "Sauers/daughter-eim1 144B uncensored model sparks debate"
+    ],
+    "ai-community": [
+      "The Grug Brained AI-Developer LLM essay: 59 score, 38 comments",
+      "AI made a query 141x faster, then described a plan that never existed",
+      "I injected 16 bugs into my ML experiment; tests caught only 5",
+      "Tool fragmentation fatigue: 27 reactions on Dev.to",
+      "10 months of local AI in Java: practical deployment write-up",
+      "AI Wrote a Tutorial, I Trashed It and Started Over: 54 reactions"
+    ]
+  }
+}
