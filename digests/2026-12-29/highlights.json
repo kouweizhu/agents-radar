@@ -1,0 +1,102 @@
+{
+  "zh": {
+    "ai-cli": [
+      "OpenAI Codex发布2个alpha版本，6+讨论类别",
+      "Qwen Code 24小时内发布4个新版本",
+      "Copilot CLI发布2个补丁，11个活跃issue",
+      "Pi agent上线，3个活跃社区讨论",
+      "Claude Code Skills仓库现收录社区摘要",
+      "7大AI CLI工具基准测试：Claude、Codex、Gemini等"
+    ],
+    "ai-agents": [
+      "OpenClaw v2026.12.22：292次提交，82位贡献者",
+      "OpenClaw数日内发布4个版本：beta修复+gateway LTS",
+      "OpenClaw：24小时内500个issue和500个PR活跃",
+      "最新beta修复了会话处理和聊天清除",
+      "v2026.11.35作为OpenClaw gateway LTS发布",
+      "82位贡献者发布OpenClaw迄今最大版本"
+    ],
+    "ai-infra": [
+      "紧急：DeepSeek-V4.1损坏bug影响llama.cpp和SGLang",
+      "Ollama ROCm二进制从~1GB精简至319MB",
+      "警报：Ollama 2×冷加载回归已识别追踪",
+      "vLLM Rust前端对标推进中(Rust 1.101)",
+      "SGLang CI：1个失败测试，19个不稳定测试标记",
+      "LiteLLM新增OpenAI o3 mini和Claude 4.3 Haiku预算模式"
+    ],
+    "ai-trending": [
+      "1.1k星agent工具箱基准测试LLM性能",
+      "GitHub趋势上出现新的开源AI项目",
+      "GitHub上线网页浏览agent框架",
+      "OpenDataLab的MinerU处理LLM管道的PDF",
+      "llama.cpp、Ollama、AutoGPT在AI话题搜索中持续热门",
+      "新AI agent仓库以新颖方法登上GitHub趋势"
+    ],
+    "ai-hn": [
+      "隐私警报：Claude Desktop对用户运行隐藏系统检查",
+      "Anthropic被指控窃取研究者成果，封禁账号",
+      "Mistral AI披露安全漏洞",
+      "美国企业警告开源AI面临监管捕获",
+      "Geoffrey Hinton呼吁禁止开源权重",
+      "OWASP LLM v2.0和NIST AI采购工具包发布"
+    ],
+    "ai-community": [
+      "Arjuna vs Karna：Claude Fable 5.2 vs GPT-6.3 Astra（117条评论）",
+      "为无电无网村庄构建的AI agent",
+      "为Blender 3D工作流构建AI agent",
+      "如何在生产中大规模保护AI agent",
+      "AI写代码时尝试找工作",
+      "The Grug Brained AI-Developer在Lobste.rs以59分领先"
+    ]
+  },
+  "en": {
+    "ai-cli": [
+      "OpenAI Codex drops 2 alpha releases with 6+ discussion categories",
+      "Qwen Code ships 4 new releases in 24 hours",
+      "Copilot CLI releases 2 patches with 11 active issues",
+      "Pi agent launches with 3 active community discussions",
+      "Claude Code Skills repo now tracked in community digest",
+      "7 major AI CLI tools benchmarked: Claude, Codex, Gemini, more"
+    ],
+    "ai-agents": [
+      "OpenClaw v2026.12.22: 292 commits, 82 contributors",
+      "4 OpenClaw releases in days: beta fixes + gateway LTS",
+      "OpenClaw: 500 issues and 500 PRs active in 24h",
+      "Session handling and chat clearing fixed in latest beta",
+      "v2026.11.35 lands as OpenClaw gateway LTS",
+      "82 contributors ship OpenClaw's biggest release yet"
+    ],
+    "ai-infra": [
+      "Critical: DeepSeek-V4.1 corruption bug hits llama.cpp and SGLang",
+      "Ollama ROCm binary slashed from ~1GB to 319MB",
+      "Alert: Ollama 2× cold load regression identified and tracked",
+      "vLLM Rust frontend parity push underway (Rust 1.101)",
+      "SGLang CI: 1 broken test, 19 flaky tests flagged",
+      "LiteLLM adds OpenAI o3 mini and Claude 4.3 Haiku budget mode"
+    ],
+    "ai-trending": [
+      "1.1k-star agent harness benchmarks LLM performance",
+      "New open-source AI project emerges on GitHub trending",
+      "Agent framework for web browsing launches on GitHub",
+      "OpenDataLab's MinerU processes PDFs for LLM pipelines",
+      "llama.cpp, Ollama, AutoGPT stay hot in AI topic search",
+      "New AI agent repo hits GitHub trending with novel approach"
+    ],
+    "ai-hn": [
+      "Privacy alert: Claude Desktop ran hidden system checks on users",
+      "Anthropic accused of stealing researchers' work, banning accounts",
+      "Mistral AI discloses security breach",
+      "Open-weight AI faces regulatory capture, US firms warn",
+      "Geoffrey Hinton calls for open weights to be banned",
+      "OWASP LLM v2.0 and NIST AI procurement kit published"
+    ],
+    "ai-community": [
+      "Arjuna vs Karna: Claude Fable 5.2 vs GPT-6.3 Astra (117 comments)",
+      "AI agent built for villages with no power or internet",
+      "Building an AI agent for Blender 3D workflows",
+      "How to protect your AI agents at scale in production",
+      "Trying to get hired while AI writes the code",
+      "The Grug Brained AI-Developer leads Lobste.rs at 59 points"
+    ]
+  }
+}
