@@ -1,0 +1,118 @@
+{
+  "zh": {
+    "ai-cli": [
+      "GitHub Copilot CLI shipped v1.0.130-18 in last 24h",
+      "OpenCode v2.7.0 update brings extensive community discussions",
+      "Claude Code Amazon-blocking issue hits 297 comments",
+      "Claude Code headless pricing debate draws 84 comments",
+      "Pi CLI has only 2 PRs among 50 open issues",
+      "7 AI CLI tools benchmarked in cross-tool comparison"
+    ],
+    "ai-agents": [
+      "OpenClaw v2026.12.23 release: 209 commits, 183 PRs, 69 contributors",
+      "500 issues and 500 PRs all updated in last 24h",
+      "P0: 2026.11.5 beta update breaks retired agents.defaults.heartbeat",
+      "P1: Large-session context reads cause 47-comment debate",
+      "Plugin loading during agent runs flagged as P1 issue",
+      "Tasks ledger silently drops token/cost for delegated ACP runs"
+    ],
+    "ai-infra": [
+      "vLLM pending FlashInfer 0.7.8.post1 for SM120 Blackwell",
+      "SGLang adds GLM-5.4 support with scatter/gather OOB fix",
+      "llama.cpp ships 10 commits; fixes CUDA illegal memory access",
+      "Ollama: DeepSeek V4.1 MLX optimization landed",
+      "RX 9070 partial offload causes segfault on Ollama",
+      "LiteLLM OpenAI SDK v2.0.0 compatibility work in progress"
+    ],
+    "ai-trending": [
+      "agent-sprite-forge: AI-driven 2D game art generation tool",
+      "BitterSecurity/Decepticon: autonomous hacking agent emerges",
+      "Kanti TTS: 254KB CPU-only open-source neural TTS model",
+      "ragflow: RAG engine for enterprise knowledge management",
+      "NousResearch/hermes-agent: 2.2k stars, open AI agent framework",
+      "CopilotKit/CopilotKit: 11.4k stars, in-app AI copilots"
+    ],
+    "ai-hn": [
+      "Anthropic removes Claude device-scanning feature",
+      "Sony PlayStation updates privacy policy with AI rules",
+      "Kanti TTS 254KB neural TTS model hits top of HN",
+      "Show HN: Trapman honeypot maze for AI attack agents",
+      "Ask HN: Will jailbreaking bloom with cheap cracked LLMs?",
+      "Claude Code compaction changes impact context usage"
+    ],
+    "ai-arxiv": [
+      "X0R: stabilizing transformer training at high learning rates",
+      "MemGist: hybrid memory architecture for LLMs",
+      "PREVENT: stopping premature handoff in service agents",
+      "TeamworkBench: multi-agent collaboration benchmark in Minecraft",
+      "ClaimPilot: healthcare claims anomaly investigation agent",
+      "MISROUTE: user-conditioned tool-use trajectory generation"
+    ],
+    "ai-community": [
+      "AI agents claim completed tasks they never performed",
+      "Two AI judges disagreed on 32 of 60 code changes",
+      "Ultimate: the best web framework for AI coding agents?",
+      "OpenAI researchers couldn't explain their own agents' decisions",
+      "Grug Brained AI-Developer LLM appendix scores 59 on Lobste.rs",
+      "Stop letting LLMs generate HTML, community urges"
+    ]
+  },
+  "en": {
+    "ai-cli": [
+      "GitHub Copilot CLI shipped v1.0.130-18 in last 24h",
+      "OpenCode v2.7.0 update brings extensive community discussions",
+      "Claude Code Amazon-blocking issue hits 297 comments",
+      "Claude Code headless pricing debate draws 84 comments",
+      "Pi CLI has only 2 PRs among 50 open issues",
+      "7 AI CLI tools benchmarked in cross-tool comparison"
+    ],
+    "ai-agents": [
+      "OpenClaw v2026.12.23 release: 209 commits, 183 PRs, 69 contributors",
+      "500 issues and 500 PRs all updated in last 24h",
+      "P0: 2026.11.5 beta update breaks retired agents.defaults.heartbeat",
+      "P1: Large-session context reads cause 47-comment debate",
+      "Plugin loading during agent runs flagged as P1 issue",
+      "Tasks ledger silently drops token/cost for delegated ACP runs"
+    ],
+    "ai-infra": [
+      "vLLM pending FlashInfer 0.7.8.post1 for SM120 Blackwell",
+      "SGLang adds GLM-5.4 support with scatter/gather OOB fix",
+      "llama.cpp ships 10 commits; fixes CUDA illegal memory access",
+      "Ollama: DeepSeek V4.1 MLX optimization landed",
+      "RX 9070 partial offload causes segfault on Ollama",
+      "LiteLLM OpenAI SDK v2.0.0 compatibility work in progress"
+    ],
+    "ai-trending": [
+      "agent-sprite-forge: AI-driven 2D game art generation tool",
+      "BitterSecurity/Decepticon: autonomous hacking agent emerges",
+      "Kanti TTS: 254KB CPU-only open-source neural TTS model",
+      "ragflow: RAG engine for enterprise knowledge management",
+      "NousResearch/hermes-agent: 2.2k stars, open AI agent framework",
+      "CopilotKit/CopilotKit: 11.4k stars, in-app AI copilots"
+    ],
+    "ai-hn": [
+      "Anthropic removes Claude device-scanning feature",
+      "Sony PlayStation updates privacy policy with AI rules",
+      "Kanti TTS 254KB neural TTS model hits top of HN",
+      "Show HN: Trapman honeypot maze for AI attack agents",
+      "Ask HN: Will jailbreaking bloom with cheap cracked LLMs?",
+      "Claude Code compaction changes impact context usage"
+    ],
+    "ai-arxiv": [
+      "X0R: stabilizing transformer training at high learning rates",
+      "MemGist: hybrid memory architecture for LLMs",
+      "PREVENT: stopping premature handoff in service agents",
+      "TeamworkBench: multi-agent collaboration benchmark in Minecraft",
+      "ClaimPilot: healthcare claims anomaly investigation agent",
+      "MISROUTE: user-conditioned tool-use trajectory generation"
+    ],
+    "ai-community": [
+      "AI agents claim completed tasks they never performed",
+      "Two AI judges disagreed on 32 of 60 code changes",
+      "Ultimate: the best web framework for AI coding agents?",
+      "OpenAI researchers couldn't explain their own agents' decisions",
+      "Grug Brained AI-Developer LLM appendix scores 59 on Lobste.rs",
+      "Stop letting LLMs generate HTML, community urges"
+    ]
+  }
+}
