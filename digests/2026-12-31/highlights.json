@@ -1,0 +1,118 @@
+{
+  "zh": {
+    "ai-cli": [
+      "OpenAI Codex：42条社区讨论 — 最高活跃度",
+      "Gemini CLI v0.76.0-nightly 发布，关闭6个PR",
+      "GitHub Copilot CLI：v1.0.130-19/20 发布",
+      "Qwen Code：一天8个版本 — 最高产出",
+      "OpenCode cli-rs：v0.1.0-preview.11 发布",
+      "Claude Code：50个issues更新，P1插件停滞中"
+    ],
+    "ai-agents": [
+      "OpenClaw：470个issues，500个PR — 量大",
+      "P0 SQLite WAL损坏：30条评论，暂无修复",
+      "P1插件加载停滞：26条评论，处理中",
+      "P1 claude-cli会话失效仍未解决",
+      "Apple Watch语音bug：P0级别，10条评论",
+      "npm更新Gateway卡住19分钟：33条评论"
+    ],
+    "ai-infra": [
+      "vLLM：RAFT内核合并 — 重大服务提升",
+      "SGLang：引擎快照与回放合并",
+      "llama.cpp：11个版本 — XDNA、Hexagon NPU支持",
+      "Ollama：多用户服务的Redis限流合并",
+      "LiteLLM：Anthropic流式SDK替换已发布",
+      "Unsloth：微调工作室+自定义数据集支持启动"
+    ],
+    "ai-trending": [
+      "Firecrawl：AI代理网页抓取平台流行中",
+      "Hermes-agent：4.9k星，NousResearch旗舰项目",
+      "RAGFlow：InfiniFlow RAG引擎快速获得关注",
+      "MinerU：OpenDataLab文档转换工具崛起",
+      "agent-sprite-forge：AI生成2D游戏美术",
+      "BitterSecurity/Decepticon：自动化黑客工具发布"
+    ],
+    "ai-hn": [
+      "LLM工作原理：直观可视化指南登上HN",
+      "Claude Opus 5.6：道德争议导致项目沉寂",
+      "ARTEX：HN上的AI攻击蜜罐迷宫",
+      "Yann LeCun：AI只是记忆互联网，并不真正智能",
+      "Kanti TTS：254KB纯CPU开源神经TTS模型",
+      "Anthropic隐藏追踪：Reddit标记追踪工具"
+    ],
+    "ai-arxiv": [
+      "MoE投机解码：还有多少提速空间？",
+      "SQLAct：网络代理的动作空间探索",
+      "LLM代理：从静默工具故障中恢复",
+      "护栏突破：当代理拒绝\"不\"的回答",
+      "ChoiceBreak：决策模型越狱研究",
+      "时空频谱：领域对抗脑电解码研究"
+    ],
+    "ai-community": [
+      "Grug编程思想：59分HN评分，39条评论",
+      "Dev.to：changelog-bot v1.0.0 — 68个反应",
+      "MCP服务器：16个反应，dev.to上16条评论",
+      "氛围编程：AI辅助开发文章 — 17个反应",
+      "Anthropic隐藏追踪：Lobste.rs上2分，引发争议",
+      "IntelliJ AI：代理代码质量问题 — 6个反应"
+    ]
+  },
+  "en": {
+    "ai-cli": [
+      "OpenAI Codex: 42 community discussions — top activity",
+      "Gemini CLI v0.76.0-nightly released with 6 PRs closed",
+      "GitHub Copilot CLI: v1.0.130-19/20 released",
+      "Qwen Code: 8 releases in one day — highest output",
+      "OpenCode cli-rs: v0.1.0-preview.11 released",
+      "Claude Code: 50 issues updated, P1 plugin stall active"
+    ],
+    "ai-agents": [
+      "OpenClaw: 470 issues, 500 PRs — massive volume",
+      "P0 SQLite WAL corruption: 30 comments, no fix yet",
+      "P1 plugin loading stalls: 26 comments, ongoing",
+      "P1 claude-cli session invalidation still unresolved",
+      "Apple Watch voice bug: P0 severity, 10 comments",
+      "npm update Gateway stalled for 19 min: 33 comments"
+    ],
+    "ai-infra": [
+      "vLLM: RAFT kernel integration merged — major serving boost",
+      "SGLang: Engine Snapshot and Replay merged",
+      "llama.cpp: 11 releases — XDNA, Hexagon NPU support",
+      "Ollama: Redis rate limiting merged for multi-user serving",
+      "LiteLLM: Anthropic streaming SDK replacement shipped",
+      "Unsloth: Fine-tuning studio + custom dataset support launched"
+    ],
+    "ai-trending": [
+      "Firecrawl: Web scraping platform for AI agents trending",
+      "Hermes-agent: 4.9k GitHub stars, NousResearch flagship",
+      "RAGFlow: InfiniFlow RAG engine gaining rapid traction",
+      "MinerU: OpenDataLab document transformation tool rising",
+      "agent-sprite-forge: 2D game art generation with AI",
+      "BitterSecurity/Decepticon: Autonomous hacking agent released"
+    ],
+    "ai-hn": [
+      "How LLMs work: intuitive visual guide leads HN",
+      "Claude Opus 5.6: silenced project over ethics — debate",
+      "ARTEX honeypot maze for AI attack agents on HN",
+      "Yann LeCun: AI memorized the internet, not intelligent",
+      "Kanti TTS: 254KB CPU-only open neural TTS model",
+      "Anthropic's hidden tracking: Reddit flags tracking tool"
+    ],
+    "ai-arxiv": [
+      "Speculative Decoding on MoE: how much speedup is left?",
+      "SQLAct: SQL as action space for web agents paper",
+      "LLM Agents: recovering from silent tool failures",
+      "Guardrail Evasion: when agents don't take no for an answer",
+      "ChoiceBreak: jailbreaking decision models paper",
+      "Spatio-Spectral: domain-adversarial EEG decoding paper"
+    ],
+    "ai-community": [
+      "Grug Brained Developer: 59 HN score, 39 comments",
+      "Dev.to: changelog-bot v1.0.0 — 68 reactions",
+      "MCP servers: 16 reactions, 16 comments on dev.to",
+      "vibe coding: AI-assisted dev article — 17 reactions",
+      "Anthropic hidden tracking: 2 Lobste.rs score, controversy",
+      "IntelliJ AI: agent code quality issues — 6 reactions"
+    ]
+  }
+}
