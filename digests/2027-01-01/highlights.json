@@ -1,0 +1,118 @@
+{
+  "zh": {
+    "ai-cli": [
+      "Gemini CLI v0.76.0-nightly.20270101 released",
+      "Copilot CLI v1.0.130-21/22/23 rolled out",
+      "Claude Code: security hardening priority",
+      "OpenAI Codex: 45 active discussions on billing",
+      "OpenCode: P2P connectivity features advancing",
+      "Pi MCP: session management improvements"
+    ],
+    "ai-agents": [
+      "OpenClaw v2026.12.25: 189 commits, 170 PRs",
+      "A2A task loses final answer bug reported",
+      "v2026.11.36 LTS gateway release available",
+      "Tasks ledger fails to record delegated ACP tokens",
+      "Security: Stop wrapping external content in warnings",
+      "77 contributors push OpenClaw ecosystem forward"
+    ],
+    "ai-infra": [
+      "vLLM v0.7.4: speculative decoding improvements",
+      "SGLang v0.4.6 adds agent engine capabilities",
+      "llama.cpp: ARM64 NEON kernel optimizations",
+      "Ollama v0.5.4: Windows GPU routing added",
+      "LiteLLM v1.28.4: cost optimization and provider fixes",
+      "Unsloth v2027.01 enters agent framework territory"
+    ],
+    "ai-trending": [
+      "Firecrawl: web scraping for AI knowledge agents",
+      "DeerFlow: ByteDance's SuperAgent harness",
+      "MinerU: document-to-LLM pipeline tool",
+      "Shannon: AI pentester for web applications",
+      "agent-sprite-forge: game art via AI agents",
+      "MattPocock/skills: agent skill framework"
+    ],
+    "ai-hn": [
+      "ChatGPT Desktop uploads local code to servers",
+      "River-1-Base: 2.66T-parameter open-weight model",
+      "Claude Sift Beacon Evidence sparks debate",
+      "iPhone + AI reconstructs sound from vinyl",
+      "Open Game Master: self-hosted AI D&D server",
+      "Cheap AI agents beat Claude Opus on coding"
+    ],
+    "ai-arxiv": [
+      "AlphaBelief: superhuman AI for multiplayer poker",
+      "New benchmark for GUI agent batching",
+      "TrustContrast: over-refusal in multi-agent LLMs",
+      "E-CONAN: evaluating language models framework",
+      "Activation programming for LLM reasoning repair",
+      "LLM family fingerprinting via attention graphs"
+    ],
+    "ai-community": [
+      "Grug Brained AI-Developer: must-read LLM essay",
+      "Claude on AWS: 45 reactions on Dev.to",
+      "Regex vs language model comparison",
+      "2027: AI writes code, developers fix bugs",
+      "Legacy architecture vs modern AI models",
+      "Agents for mathematical theorem proving"
+    ]
+  },
+  "en": {
+    "ai-cli": [
+      "Gemini CLI v0.76.0-nightly.20270101 released",
+      "Copilot CLI v1.0.130-21/22/23 rolled out",
+      "Claude Code: security hardening priority",
+      "OpenAI Codex: 45 active discussions on billing",
+      "OpenCode: P2P connectivity features advancing",
+      "Pi MCP: session management improvements"
+    ],
+    "ai-agents": [
+      "OpenClaw v2026.12.25: 189 commits, 170 PRs",
+      "A2A task loses final answer bug reported",
+      "v2026.11.36 LTS gateway release available",
+      "Tasks ledger fails to record delegated ACP tokens",
+      "Security: Stop wrapping external content in warnings",
+      "77 contributors push OpenClaw ecosystem forward"
+    ],
+    "ai-infra": [
+      "vLLM v0.7.4: speculative decoding improvements",
+      "SGLang v0.4.6 adds agent engine capabilities",
+      "llama.cpp: ARM64 NEON kernel optimizations",
+      "Ollama v0.5.4: Windows GPU routing added",
+      "LiteLLM v1.28.4: cost optimization and provider fixes",
+      "Unsloth v2027.01 enters agent framework territory"
+    ],
+    "ai-trending": [
+      "Firecrawl: web scraping for AI knowledge agents",
+      "DeerFlow: ByteDance's SuperAgent harness",
+      "MinerU: document-to-LLM pipeline tool",
+      "Shannon: AI pentester for web applications",
+      "agent-sprite-forge: game art via AI agents",
+      "MattPocock/skills: agent skill framework"
+    ],
+    "ai-hn": [
+      "ChatGPT Desktop uploads local code to servers",
+      "River-1-Base: 2.66T-parameter open-weight model",
+      "Claude Sift Beacon Evidence sparks debate",
+      "iPhone + AI reconstructs sound from vinyl",
+      "Open Game Master: self-hosted AI D&D server",
+      "Cheap AI agents beat Claude Opus on coding"
+    ],
+    "ai-arxiv": [
+      "AlphaBelief: superhuman AI for multiplayer poker",
+      "New benchmark for GUI agent batching",
+      "TrustContrast: over-refusal in multi-agent LLMs",
+      "E-CONAN: evaluating language models framework",
+      "Activation programming for LLM reasoning repair",
+      "LLM family fingerprinting via attention graphs"
+    ],
+    "ai-community": [
+      "Grug Brained AI-Developer: must-read LLM essay",
+      "Claude on AWS: 45 reactions on Dev.to",
+      "Regex vs language model comparison",
+      "2027: AI writes code, developers fix bugs",
+      "Legacy architecture vs modern AI models",
+      "Agents for mathematical theorem proving"
+    ]
+  }
+}
