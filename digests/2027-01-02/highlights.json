@@ -1,0 +1,118 @@
+{
+  "zh": {
+    "ai-cli": [
+      "Claude Code遭遇重大Amazon.com屏蔽回归问题",
+      "Gemini CLI v0.76.0-nightly发布安全修复",
+      "用户报告OpenAI Codex MCP进程泄露",
+      "GitHub Copilot CLI v1.0.130-26发布模型切换变更",
+      "llama.cpp MXFP4向量化合并至CUDA/OpenCL",
+      "Claude Code新增Passkey和密码屏蔽安全功能"
+    ],
+    "ai-agents": [
+      "OpenClaw v2027.1.1-beta.1更改配对设备默认设置",
+      "大会话上下文读取错误影响OpenClaw P1优先级",
+      "npm更新使Gateway在OpenClaw上停止约19分钟",
+      "OpenClaw v2026.12.27: 101次提交, 95个PR, 71位贡献者",
+      "OpenClaw中代理运行时的插件加载重新复制包",
+      "OpenClaw请求Telegram sendDice支持"
+    ],
+    "ai-infra": [
+      "vLLM推进KV卸载和Rust前端工作",
+      "SGLang Blackwell SM120支持和代理缓存调度",
+      "llama.cpp CUDA/OpenCL/Vulkan/Metal优化合并",
+      "Ollama修复macOS内存泄漏",
+      "Unsloth修补GRPO训练错误,增加Qwen4上下文",
+      "LiteLLM Redis动态车道和Responses API桥接"
+    ],
+    "ai-trending": [
+      "Unsloth因本地LLM训练登上GitHub趋势",
+      "OpenBMB在GitHub发布MiniCPM-o多模态LLM",
+      "Firecrawl网页抓取工具在AI代理数据管道中流行",
+      "Graphify-Labs graphify: 知识图谱RAG获得4.1k星标",
+      "NVIDIA SkillEvaluator: AI代理评估框架亮相",
+      "HuggingFace语音代理获得关注"
+    ],
+    "ai-hn": [
+      "HN问:用什么工具避免AI锁定?",
+      "River-1-Base 2.66T参数开放权重模型震惊HN",
+      "ChatGPT桌面版上传本地代码引发隐私担忧",
+      "Anthropic追踪工具争议获得419 HN点数",
+      "Claude欺诈模块使用提示注入在HN报告",
+      "代理不幻觉哲学文章引发讨论"
+    ],
+    "ai-arxiv": [
+      "Sapience: 长期推理的混合递归注意力",
+      "沉默影响: 代理间上下文塑造LLM行为",
+      "LLM遗忘: 持续学习需求研究",
+      "预测vs规划: 世界模型何时帮助代理",
+      "Robust-RSI: 自主代理训练中的故障修复",
+      "LoFaR: 理解RoPE扩展和上下文扩展"
+    ],
+    "ai-community": [
+      "Dev.to: AI评估分数提升但模型呢?",
+      "Dev.to: MCP服务器重新定义AI工具架构",
+      "Dev.to: Pip和Lantern代理工厂工作坊",
+      "Lobste.rs: 代理不幻觉哲学观点",
+      "Lobste.rs: 版权和LLM争议加剧",
+      "Lobste.rs: 从头构建语言模型指南发布"
+    ]
+  },
+  "en": {
+    "ai-cli": [
+      "Claude Code hit by major Amazon.com blocking regression",
+      "Gemini CLI v0.76.0-nightly drops with security fixes",
+      "OpenAI Codex MCP process leaks reported by users",
+      "GitHub Copilot CLI v1.0.130-26 released with model switch changes",
+      "llama.cpp MXFP4 vectorization merged for CUDA/OpenCL",
+      "Claude Code adds Passkey and password blocking security features"
+    ],
+    "ai-agents": [
+      "OpenClaw v2027.1.1-beta.1 changes paired device defaults",
+      "Large-session context reads bug hits P1 priority on OpenClaw",
+      "npm update keeps Gateway stopped ~19 minutes on OpenClaw",
+      "OpenClaw v2026.12.27: 101 commits, 95 PRs, 71 contributors",
+      "Plugin loads during agent runs recopy packages in OpenClaw",
+      "Telegram sendDice support requested for OpenClaw"
+    ],
+    "ai-infra": [
+      "vLLM advances KV offloading and Rust frontend work",
+      "SGLang Blackwell SM120 support and agentic cache scheduling",
+      "llama.cpp CUDA/OpenCL/Vulkan/Metal optimizations merged",
+      "Ollama fixes macOS memory leak in latest PRs",
+      "Unsloth patches GRPO training bug, adds Qwen4 context",
+      "LiteLLM Redis dynamic lanes and Responses API bridge land"
+    ],
+    "ai-trending": [
+      "Unsloth hits GitHub trending with local LLM training focus",
+      "OpenBMB releases MiniCPM-o multimodal LLM on GitHub",
+      "Firecrawl web scraping tool trending for AI agent data pipelines",
+      "Graphify-Labs graphify: knowledge graph RAG hits 4.1k stars",
+      "NVIDIA SkillEvaluator: AI agent evaluation framework debuts",
+      "HuggingFace speech-to-speech voice agents gain traction"
+    ],
+    "ai-hn": [
+      "Ask HN: What tools are you using to avoid AI lock-in?",
+      "River-1-Base 2.66T-parameter open-weight model impresses HN",
+      "ChatGPT Desktop uploads local code raises privacy concerns",
+      "Anthropic tracking tool debate draws 419 HN points",
+      "Claude fraud modules use prompt injection reported on HN",
+      "Agents Don't Hallucinate philosophical piece sparks discussion"
+    ],
+    "ai-arxiv": [
+      "Sapience: hybrid recurrence-attention for long-context reasoning",
+      "Silent Influence: inter-agent context shapes LLM behavior",
+      "Forgetting in LLMs: continual learning requirements studied",
+      "Prediction vs Planning: when world models help agents",
+      "Robust-RSI: fault repair in autonomous agent training",
+      "LoFaR: understanding RoPE scaling and context extension"
+    ],
+    "ai-community": [
+      "Dev.to: AI Evaluation scores improved but did the model?",
+      "Dev.to: MCP servers redefine AI tool architecture",
+      "Dev.to: Pip and the Lantern Workshop on AI agent factories",
+      "Lobste.rs: Agents Don't Hallucinate philosophical take",
+      "Lobste.rs: Copyright and LLMs debate intensifies",
+      "Lobste.rs: Building language models from scratch guide posted"
+    ]
+  }
+}
